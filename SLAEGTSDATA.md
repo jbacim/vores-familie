@@ -3,7 +3,7 @@
 Karla Vestbo Badstue og Bjørn Vestbo Badstues stamtræ. Siden blev lavet som julegave til Frederikke i december 2026. Filen samler alt, vi fandt, så arbejdet kan fortsættes en anden gang.
 
 - **Hjemmesiden:** `index.html` er én selvstændig fil uden build-trin. Den bruger kun Google Fonts udefra.
-- **Tal:** 188 unikke personer, 12 generationer og ældste fødselsår ca. 1630 (status 16.12.2026). Tallene beregnes automatisk af siden.
+- **Tal:** 232 unikke personer, 12 generationer og ældste fødselsår ca. 1630 (status 17.12.2026). Tallene beregnes automatisk af siden.
 - **Privatliv:** Siden er sat til `noindex`, så søgemaskiner ikke viser den. Den indeholder navne på levende personer, også børn, så overvej før den deles bredt.
 
 ## Familien i dag
@@ -16,6 +16,7 @@ Karla Vestbo Badstue og Bjørn Vestbo Badstues stamtræ. Siden blev lavet som ju
   - Farfar Jørgen Gregersen (16.9.1938–4.3.2010) og farmor Else, født Poulsen (1.6.1936–2020). Randers/Romalt.
   - Morfar Verner Østergaard (f. 2.6.1932) og mormor Grete Vestbo Østergaard (10.8.1932–2013). Sinding, Silkeborg Kommune.
   - Frederikkes moster Hanne er datter af Grete og Verner.
+- **Frederikkes brødre:** Kristian Gregersen og Jonatan Gregersen. Jonatan har sønnen Konrad med Liat David.
 - **Jeppes bror:** Mikkel Badstue, gift med Pernille Mølgaard Pedersen. Døtrene Stella (7) og Nora (5).
 
 ## Sådan er data bygget op (i `index.html`)
@@ -66,24 +67,67 @@ Data ligger i `<script>`-blokken og bruger **ahnentafel-nummerering**: en person
 ## Konflikter og usikkerheder
 
 - **Christen Pedersen Badstue:** badstue.me giver fødsel 4.12.1702 i Øsløs med faren Peder Jensen i Rolighed. Bogen »Slægten Badstue« siger ca. 1704 og »ukendt herkomst«. Hans død 9.12.1793 i en alder af 89 er sikker.
+- **Marie Hansens mor:** Kaldes Christoffersen og Kristoffersen.
+- **Maren Kirstine (mor til Anna Rasmine):** Kaldes Rasmussen i dåben 1870, men Pedersen/Møller senere.
 - **Oscar Poulsens fødselsdato:** Familien har 7.12.1908, men kirkebogen og FT 1930 siger 9.12.1908. Stavemåden svinger mellem Oscar og Oskar og mellem Ejnar og Ejner.
 - **Jensine Vestbos pigenavn:** Både Lund (faren hed Thomas Christian Lund) og Thomsen, et patronym. Begge er rigtige.
 - **Grete:** Døbt Grete Lund Vestbo, men brugte ikke navnet Lund.
+- **Ørum:** FT 1911 skriver Ørum i Fjends herred, men kirkebogen viser Ørum i Sønderlyng herred ved Tjele.
 - **Verner Østergaard:** Bandholm-Verner (f. 2.6.1932, søn af Niels Christian Østergaard og Ingeborg Mortensen) matcher på dato. Familien har ikke bekræftet, at det er ham fra Sinding.
 - **"Sandsynlige" forældre:** Personer med "Sandsynlig" i noten bygger kun på folketællinger, ikke på kirkebøger.
 - **Brindt.dk:** Data før ca. 1891 stammer fra Erik Brindt og bør tjekkes mod kirkebøgerne.
 - **Østergaard'erne i Sinding:** Hans, Axel, Karen, Jens og Maren på Sinding Kirkegård er formentlig ikke i familie med Verner.
 
-## Åbne spor (næste gang)
+## Åbne spor – hvor hver linje går i stå (efter dybdesøgningen 17.12.2026)
 
-1. **Marie Hansen (f. 18.1.1909)**, Elses mor. Brylluppet med Oscar var 10.9.1933, og Hobro-kirkebogen 1936 skriver noget som »Viede i Rarup« (Karup? Rårup?). Det var ikke i Mariager. Find sognet, så giver vielsen hendes forældre.
-2. **Petrea Gregersen (5.9.1902–5.11.1974)**, Jørgens mor. Pigenavn og forældre mangler; måske Petrea Jensine. Brylluppet med Magnus var ca. 1925–35, sandsynligvis i Kristrup.
-3. **Jens Gregersen (f. 13.11.1865, Mariager landsogn/Alstrup)** og **Kirstine Petersen (f. 28.2.1872, Kristrup)**: deres forældre og vielse ca. 1896.
-4. **Vestbo-navnet:** Hvornår blev det taget (efter 1890)? Find også vielsen mellem J.J.J. Jensen og Jensine Lund (ca. 1878, sandsynligvis Sæby).
-5. **Christian Østergaards dåb (20.6.1866, Ørum, Fjends herred):** Kandidaterne til hans forældre er Niels Nielsen og Kjersten Pedersen.
-6. **Kirkebogstjek af de sandsynlige forældre:** Jens Svendsen, Peter Jensen Lund og Christen Sørensen (Fajstrup). Ane Kristensens forældre (Ikast 1864) og Søren Jensens forældre (Fajstrup 1852) mangler også.
-7. **Thy:** Michel Jensen Hummelshøjs forældre (Stagstrup ca. 1816) og Gundgaard-familien i Hassing. Desuden Frederiksen/Olesen (Hørdum, Ravnstrup), farveren Niels Christian Madsen Nielsen (Morup Mølle) og Poul Christian Poulsen.
-8. **Thisted Kirkegård:** gravsten for farfar Arne og farmor Grethe.
+**Bemærk:** Danish Family Search har en daglig grænse på 20 visninger af folketællingslister pr. konto. Når flere agenter søger samtidig på samme konto, giver det HTTP 500-fejl og blandede søgeresultater. Kør højst 1–2 ad gangen, og brug kirkebøgerne direkte.
+
+**Gregersen (Frederikkes farfars far):**
+- **Petrea Frandsine Sørensen (f. 5.9.1902):** Forældre ukendte. Hun og Magnus blev ikke gift i Randers Sct. Peder (1925–38), Kristrup (1935–38) eller Årslev (1930–38). Tjek Sct. Morten, Hornbæk og Kristrup 1925–34. Spor: gudmoderen ved Jørgens dåb 1938, fru Karl Jensen født Sørensen, Randers Sct. Peder.
+- **Gregers Hammer og Gjertrud Christensdatter:** Deres vielse er ikke i Mariager 1857 (FT 1901 siger 1857) – læs 1855–56. Gjertruds forældre: Mariager-bogen 1833–46.
+- **Mette Marie Gregersdatter (ca. 1800):** Faren Gregers døde før 1822, og moren blev gift med bager N. Pedersen i Mariager. Find hendes begravelse ca. 1826–34.
+- **Hammer-gården i Alstrup:** Søren Jensen Hammer (ca. 1753) – FT 1787 og Mariager-bogen 1760–94.
+- **Jens Pedersen Kok og Karen Marie Pedersdatter (Romalt):** Kristrup-bøgerne før 1831 er ikke transskriberede.
+- **Anders Nielsen Bak og Kirsten Sørensdatter (Rostrup):** Ikke gift i Rostrup 1824–30. Fødesteder i FT 1845/1850.
+
+**Poulsen/Hansen (Frederikkes farmors linje):**
+- **Hans Peder Hansen og Anna Hansine Christoffersen (Aarup 1909):** Vielsen er ikke i Skydebjerg, Asperup (1907–08) eller Nørre Åby (1906–08). Anna Hansine er måske født 16.2.1885 i Marstal. Tjek Maries konfirmation 1923 og FT 1911/1916.
+- **Rasmus Nielsen og Kirsten Pedersdatter (Funder):** Rasmus' begravelse 1834–40 og Kirstens dåb ca. 1780 i Kragelund.
+- **Michel Michelsen og Maren Laursdatter (Kragelund):** Hans begravelse 1835–40, vielsen ca. 1830 og Marens dåb ca. 1796 i Balle.
+- **Niels Peter Andersen og Ane Marie Christensdatter (Grødde Mark):** Vielsen ca. 1845–63 i Ikast eller Rind.
+- **Jacob Jørgensen:** Ikke i Rindum 1835–40 – måske Rind. Ane Sørensdatters dåb ca. 1843–44 i Ikast.
+
+**Østergaard/Mortensen (Frederikkes morfars linje):**
+- **Niels Christensen Vestergaard:** Død 1870–1901 (Ørum). Hans forældre Christen Christensen Vestergaard (Vorning, ca. 1784) og Dorthe Nielsdatter – vielse ca. 1823 i Vorning eller nabosogn.
+- **Jens Jensen Smed og Ane Thomasdatter (Rejstrup, Sønderbæk):** Vielse ca. 1836 og deres dåb.
+- **Christen Kjeldsen og Ane Jensdatter (Kølsen, Vorde):** Vielse ca. 1830–33 (Vorde 1813–37).
+- **Marie Kjellerup:** Født ca. 1846 i Overlund ved Viborg – forældre ukendte.
+- **Sundby på Falster:** Morten Larsen og Anne Rasmusdatter; Niels Rasmussen og Bodil Rasmusdatter (Stadager 1814–39). Ole Christian Pedersen og Maren Kirstine – vielse i Nørre Kirkeby ca. 1860–69.
+
+**Vestbo/Jensen (Frederikkes mormors linje):**
+- **J.J.J. Jensen og Jensine Lund:** Vielse 1877–79 ikke fundet i Furreby, Sæby eller Frederikshavn. Prøv Hørby og Skagen, eller en borgerlig eller metodistisk vielse. Navnet Vestbo blev taget mellem 1890 og 1908.
+- **Jens Severin Jensen og Mette Marie Johansen:** Vielse ca. 1852 – ikke i Furreby 1849–53. Hendes forældre (Frederikshavn 1818–21 ikke transskriberet).
+- **Søren Nielsen og Johanne Jensdatter (Lyngby, Børglum herred):** Lyngby-bøgerne starter 1814.
+- **Peder Jensen Lund og Maren Kirstine Christensdatter (Sæby):** Vielse ca. 1826.
+- **Søren Jensen (smeden):** FT 1901 siger 24.1.1852 Fajstrup, men dåben er ikke i Lading. Christen Sørensen og Ane Cathrine Nielsdatter er derfor usikre som Johanne Kathrines forældre.
+- **Laurids Andersen:** Muligvis søn af Anders Nielsen og Mette Marie Laustdatter i Hingeballe, Hinge sogn (Laust f. 27.3.1821). Tjek konfirmation og vielse.
+- **Ane Kristensen (f. 1864 Ikast):** Mor Inger Hansdatter fra Bording sogn; faren er svær at læse.
+
+**Jeppes side (ikke gennemsøgt på samme måde):** Michel Jensen Hummelshøjs forældre, Gundgaard-familien i Hassing, Frederiksen/Olesen, farveren fra Morup Mølle, Badstue-stamfaren og gravstenen for Arne og Grethe i Thisted.
+
+## Nye fund, dybdesøgning 17.12.2026
+
+- **Østergaard-navnet** kommer sandsynligvis fra gården efter Niels Lausen Østergaard i Ørum. Niels Christensen Vestergaard giftede sig med hans enke i 1861. Både Christen Østergaard (Nielsen) og svigerfaren Niels Christian Kjeldsen (Christensen) tog nyt efternavn i 1905.
+- **Kok-navnet:** Peder Jensen Kok og datteren Kirstine fik kongelig bevilling på navnet i 1905.
+- **Fiskerlinjen fra Løkken** går til Søren Nielsen (ca. 1755) i Lyngby sogn.
+- **Ældste generationer på Frederikkes side:** ca. 1753–1763 (Hammer i Alstrup og Lyngby).
+
+## Nye fund 17.12.2026 (Frederikkes side)
+
+- **Marie Hansen** blev født i Aarup på Fyn og gift med Oscar dér 10.9.1933. Hobro-kirkebogens »Rarup« er Aarup. I 1930 var hun husassistent hos lægen i Mariager.
+- **Petrea** hed Petrea Frandsine Sørensen (Jørgens dåb 1938).
+- **Østergaard-navnet** blev taget 28.11.1905 ved navnebevis. Christen blev døbt Christen Nielsen i Ørum, Sønderlyng herred (ikke Ørum i Fjends, som FT 1911 siger).
+- **Kirstine Pedersen** fik i 1905 lov at bruge navnet Kirstine Pedersen Kok.
 
 ## Alle personer
 
@@ -136,16 +180,16 @@ Nummereringen er børnenes: 1 = Karla og Bjørn. Side: J = Jeppes, F = Frederikk
 | 21 | J | Farmors farmor | Astrid Marie Poulsen | 1899– | Husmor i Stagstrup (folketælling 1930). |  |
 | 22 | J | Farmors morfar | Emil Mikkelsen Hummelshøj | 1897– | Født 13.10.1897 i Elsted, Snedsted sogn. Håndværker (bødker?) i Stagstrup. Navnet Hummelshøj kommer fra en fredet gravhøj og et hus, »Hummelshøjhuset«, på Skyumvej mellem Vildsund og Skyum, hvor beboeren i 1700-tallet fik tilnavnet Hummelshøj (Sydthy Årbog 2018). Gift med Jenny 12.10.1930 i Hørdum (Elnas dåb, Stagstrup kirkebog 1933). |  |
 | 23 | J | Farmors mormor | Jenny Jørgine Hummelshøj, f. Frederiksen | 1911– | Født 18.3.1911. |  |
-| 24 | F | Morfars farfar | Anders Magnus Gregersen | 1902–1986 | Født 18.3.1902 på Aarslev Præstegaard, Årslev sogn ved Randers, hvor faren var forpagter (dåb læst i kirkebogen), død 16.9.1986, begravet på Kristrup Kirkegård (dk-gravsten). Drev et mindre landbrug i Romalt ved Randers og var i en årrække sognefoged, kendt som "Sheriffen fra Romalt" (Jørgens mindeord 2010, familien). |  |
-| 25 | F | Morfars farmor | Petrea Gregersen | 1902–1974 | Jørgens mor, født 5.9.1902, død 5.11.1974. Ligger i samme grav som Magnus på Kristrup Kirkegård. Muligvis Petrea Jensine (familien). Pigenavn ukendt. |  |
+| 24 | F | Morfars farfar | Anders Magnus Gregersen | 1902–1986 | Født 18.3.1902 på Aarslev Præstegaard, Årslev sogn ved Randers, hvor faren var forpagter (dåb læst i kirkebogen). Boelsmand i Øster Romalt, hvor han drev et mindre landbrug, og i en årrække sognefoged, kendt som »Sheriffen fra Romalt« (Jørgens dåb 1938 og mindeord 2010, familien). Død 16.9.1986, begravet på Kristrup Kirkegård (dk-gravsten). |  |
+| 25 | F | Morfars farmor | Petrea Gregersen, f. Sørensen | 1902–1974 | Født 5.9.1902 som Petrea Frandsine Sørensen (mellemnavnet er svært at læse i Jørgens dåb 1938). Død 5.11.1974, begravet med Magnus på Kristrup Kirkegård. Hendes forældre og fødested er endnu ukendte. Gudmor ved Jørgens dåb var en fru Jensen, født Sørensen, fra Randers – måske Petreas søster. |  |
 | 26 | F | Morfars morfar | Oscar Ejnar Poulsen | 1908– | Født 9.12.1908 på Højris Mark i Ikast sogn, døbt 3.1.1909 i Ikast Kirke (kirkebogen; folketællingen 1930 har samme dato). Familien flyttede til Mariager, og i 1930 var han karl på Mariagergaarden, mens forældrene havde gården Louiselund på Mariager Mark. Mælkehandler i Mariager (Elses dåb 1936), senere landmand i Gjern og på Tjærby Nordgård. Præsten stavede navnet »Oskar Ejnar Paulsen«. |  |
-| 27 | F | Morfars mormor | Marie Poulsen, f. Hansen | 1909– | Født 18.1.1909. Gift med Oscar 10.9.1933. Kirkebogen ser ud til at skrive »Viede i Rarup« (måske Karup eller Rårup). Det var ikke i Mariager. Hendes forældre er endnu ukendte. |  |
-| 28 | F | Mormors farfar | Niels Christian Østergaard | 1895– | Født 13.3.1895 i Ørum sogn ved Skive (Fjends herred) og voksede op på Hørup i Vester Bjerregrav. Flyttede i 1917 til Sydsjælland som karl og siden til Falster, hvor han var fodermester. Gift 26.5.1925 i Stadager Kirke. Statshusmand ved Bandholm på Lolland (1930), med børnene Anna Marie, Niels Knud, Inge Margrethe og Kjeld, før Verner kom til i 1932. |  |
+| 27 | F | Morfars mormor | Marie Poulsen, f. Hansen | 1909– | Født 18.1.1909 i Aarup på Fyn (Skydebjerg sogn), datter af smedekarl Hans Peder Hansen (dåb læst i kirkebogen). I 1930 husassistent hos lægen Gudmund Effersøe på Havnevej i Mariager – samme by, hvor Oscar var karl. Gift med Oscar 10.9.1933 i Aarup Kirke. |  |
+| 28 | F | Mormors farfar | Niels Christian Østergaard | 1895– | Født 13.3.1895 i Ørum By, Ørum sogn ved Tjele nær Viborg (Sønderlyng herred), døbt 31.3.1895 som Niels Christian Nielsen – i kirkebogen er Nielsen streget over og Østergaard skrevet i stedet (dåb læst i kirkebogen). Voksede op på Hørup i Vester Bjerregrav. Flyttede i 1917 til Sydsjælland som karl og siden til Falster, hvor han var fodermester. Gift 26.5.1925 i Stadager Kirke. Statshusmand ved Bandholm på Lolland (1930), med børnene Anna Marie, Niels Knud, Inge Margrethe og Kjeld, før Verner kom til i 1932. |  |
 | 29 | F | Mormors farmor | Ingeborg Nielsine Østergaard, f. Mortensen | 1900– | Født 26.12.1900 i Sundby, Stadager sogn på Falster, datter af tømrermester Laurits Frederik Mortensen (dåb læst i kirkebogen). |  |
 | 30 | F | Mormors morfar | Julius Emanuel Johannes Lund Vestbo | 1896– | Født 17.8.1896 i Frederikshavn, død 10.5.1966 i Tarm, begravet ved Egvad Kirke. Familien hed oprindelig Jensen. Voksede op i København og forlod sin læreplads som 16-årig for at blive landarbejder i Jylland. Husmand i Foersum, Egvad sogn ved Tarm (folketælling 1940), senere Brosbøl pr. Tarm. Sognerådsmedlem, amtsrådsmedlem og fra 1954 formand for De samvirkende jydske Husmandsforeninger og medlem af hovedbestyrelsen for De samvirkende danske Husmandsforeninger. Har en artikel i Dansk Biografisk Leksikon. En mindesten står ved Brosbølgård. |  |
 | 31 | F | Mormors mormor | Agnes Johanne Vestbo, f. Jensen | 1909–1981 | Født 17.9.1909 i Bording, død 11.9.1981 i Lyne. Gift med Emanuel 5.5.1927. Mor til Gerda, Verner, Grete, Johannes, Helga og Else (folketælling 1940). |  |
 
-### Tiptipoldeforældre (generation 5, 26 af 32 pladser)
+### Tiptipoldeforældre (generation 5, 28 af 32 pladser)
 
 | Nr. | Side | Relation | Navn | År | Noter | brindt.dk |
 |---|---|---|---|---|---|---|
@@ -163,20 +207,22 @@ Nummereringen er børnenes: 1 = Karla og Bjørn. Side: J = Jeppes, F = Frederikk
 | 45 | J | Farmors morfars mor | Gjertrud Kirstine Hummelshøj, f. Kristensen Gundgaard | 1859– | Født 23.1.1859 i Hassing. Mor til bl.a. Abelone, Kristen Gundgaard, Johanne, Marie Magdalene, Johannes, Frederik Severin og Emil (folketælling 1901). |  |
 | 46 | J | Farmors mormors far | Hans Christian Frederiksen | 1881– | Født 31.7.1881 i Ravnstrup. Træhandler, senere landmand i Hørdum. Gift 5.4.1908 i Hørdum Kirke (Jennys dåb 1911, folketælling 1916). |  |
 | 47 | J | Farmors mormors mor | Helvine Marie Frederiksen, f. Olesen | 1886– | Født 27.3.1886 i Hørdum. |  |
-| 48 | F | Morfars farfars far | Jens Gregersen | 1865–1929 | Magnus' far, bekræftet i dåben 1902. Født 13.11.1865 i Mariager landsogn (Alstrup ifølge gravstenen). Forpagter af Aarslev Præstegaard (folketællinger 1901 og 1906), senere i Romalt, hvor han døde 10.11.1929. Begravet på Kristrup Kirkegård. |  |
-| 49 | F | Morfars farfars mor | Kirstine Gregersen, f. Petersen | 1872–1940 | Magnus' mor. Født 28.2.1872 i Kristrup sogn, død 10.3.1940. Begravet sammen med Jens på Kristrup Kirkegård. Ældste søn: Peter Gerhart (f. 1897). |  |
+| 48 | F | Morfars farfars far | Jens Gregersen | 1865–1929 | Født 13.11.1865 på Alstrup Mark i Mariager landsogn, søn af husmand Gregers Sørensen Hammer (dåb læst i kirkebogen). Kusk på Aarslev Præstegaard i 1896, siden forpagter samme sted (1901, 1906) og til sidst i Romalt, hvor han døde 10.11.1929. Gift 16.4.1896 i Kristrup Kirke. Begravet på Kristrup Kirkegård. |  |
+| 49 | F | Morfars farfars mor | Kirstine Gregersen, f. Pedersen | 1872–1940 | Født 28.2.1872 i Romalt, Kristrup sogn, datter af slagter, siden gårdmand Peder Jensen (dåb læst i kirkebogen). Fik i 1905 tilladelse til at bruge navnet Kirstine Pedersen Kok. Død 10.3.1940, begravet sammen med Jens på Kristrup Kirkegård. Ældste søn: Peter Gerhart (f. 1897). |  |
 | 52 | F | Morfars morfars far | Anders Peter Poulsen | 1872– | Født 27.12.1872 i Funder ved Silkeborg. Daglejer, husmand, siden landmand på Højris Mark i Ikast og fra senest 1930 på Louiselund, Mariager Mark. Gift 11.3.1904 i Funder Kirke. Fire børn, blandt dem Oscar og barbermester Carl Stein Poulsen. |  |
 | 53 | F | Morfars morfars mor | Marie Christine Poulsen, f. Nielsen | 1885– | Født 3.5.1885 på Grødde Mark i Ikast sogn (dåb læst i kirkebogen). |  |
-| 56 | F | Mormors farfars far | Christian Østergaard | 1866– | Født 20.6.1866 i Ørum sogn, Fjends herred. Landmand på Hørup i Vester Bjerregrav (1911). Mindst ni børn. Hans forældre er endnu ukendte; et muligt bud er Niels Nielsen og Kjersten Pedersen i Sønder Ørum. |  |
-| 57 | F | Mormors farfars mor | Maren Østergaard | 1872– | Født 6.1.1872 i Rødding, Viborg amt. Pigenavn ukendt. |  |
+| 54 | F | Morfars mormors far | Hans Peder Hansen |  | Smedekarl i Aarup på Fyn (datterens dåb 1909). |  |
+| 55 | F | Morfars mormors mor | Anna Hansine Hansen, f. Christoffersen | ca. 1886– | 23 år ved datterens dåb i 1909. Måske den Anna Hansine Kristoffersen, der blev født 16.2.1885 i Marstal på Ærø som datter af matros Klaus Kristoffersen og Andrea Hermine Kromann, og som i 1906 var syerske på Byllerup Mark ved Nørre Åby (ikke bekræftet). |  |
+| 56 | F | Mormors farfars far | Christen (Christian) Østergaard, født Nielsen | 1866– | Født 20.6.1866 i Ørum sogn, Sønderlyng herred, døbt Christen Nielsen. Fik 28.11.1905 navnebevis på navnet Christen Østergaard – derfra kommer slægtsnavnet. Gårdmand i Ørum (1892–1901), landmand på Hørup i Vester Bjerregrav (1911), aldersrentenyder i Sparkær, Borris sogn (1940). Gift 25.10.1892 i Rødding Kirke (dåb og vielse læst i kirkebogen). |  |
+| 57 | F | Mormors farfars mor | Maren Østergaard, f. Christensen | 1872– | Født 6.1.1872 på Kokholm i Rødding sogn (Nørlyng herred), datter af gårdmand Niels Christensen og Marie Kjellerup. Levede endnu i 1940 i Sparkær. |  |
 | 58 | F | Mormors farmors far | Laurits Frederik Mortensen | 1864– | Født 13.7.1864 i Stadager sogn. Tømrermester i Sundby på Falster, gift 15.12.1893 i Stadager. Enkemand i 1925. |  |
-| 59 | F | Mormors farmors mor | Anna Rasmine Mortensen, f. Pedersen | 1870–ca. 1920 | Født 6.4.1870 i Nørre Kirkeby sogn, Falster. Seks børn. Død mellem 1911 og 1925. |  |
-| 60 | F | Mormors morfars far | Jens Johan Julius (Jensen) Vestbo | 1853–1908 | Født 6.10.1853 i Løkken, Furreby sogn. Sømand i Løkken, i 1890 styrmand på fyrskibet »Skagens Rev« ved Frederikshavn, siden fyrskibsfører. Død 19.11.1908 på Københavns Amts Sygehus, Frederiksberg, boede på Dronning Olgasvej 53, begravet på Fasan Kirkegård. Familien var metodister (Herrens Kirke – Golgatha). Navnet Vestbo blev taget efter 1890. |  |
-| 61 | F | Mormors morfars mor | Jensine Severine Petrea Vestbo, f. Lund | 1854–1928 | Født 23.10.1854 i Sæby, datter af fisker Thomas Christian Lund, og derfor skiftevis kaldt Lund og Thomsen (»Thomas' datter«). Både Kraks Blå Bog og Dansk Biografisk Leksikon har altså ret. Mindst syv børn, blandt dem Julius. Død 12.1.1928 som enke, bosat i Brosbøl i Egvad. Hun døde formentlig i Tarm (dødsattest). |  |
+| 59 | F | Mormors farmors mor | Anna Rasmine Mortensen, f. Pedersen | 1870–ca. 1920 | Født 6.4.1870 i Nørre Kirkeby sogn på Falster, datter af parcellist Ole Christian Pedersen (dåb læst i kirkebogen). Seks børn. Død mellem 1911 og 1925. |  |
+| 60 | F | Mormors morfars far | Jens Johan Julius (Jensen) Vestbo | 1853–1908 | Født 6.10.1853 i Løkken, Furreby sogn. Sømand i Løkken, i 1890 styrmand på fyrskibet »Skagens Rev« ved Frederikshavn, siden fyrskibsfører. Familien hed Jensen i 1890 og Vestbo senest 1908; sønnen Siegmund blev født 1894 på Nyholmstrand i Flade sogn. Død 19.11.1908 på Københavns Amts Sygehus, Frederiksberg, boede på Dronning Olgasvej 53, begravet på Fasan Kirkegård. Familien var metodister (Herrens Kirke – Golgatha). |  |
+| 61 | F | Mormors morfars mor | Jensine Severine Petrea Vestbo, f. Lund | 1854–1928 | Født 23.10.1854 i Sæby, datter af fisker Thomas Christian Lund, og derfor skiftevis kaldt Lund og Thomsen (»Thomas' datter«). Både Kraks Blå Bog og Dansk Biografisk Leksikon har altså ret. Mindst syv børn, blandt dem Julius. Død 12.1.1928 som enke i Brosbøl, Egvad sogn, begravet 17.1.1928 på Tarm Kirkegård (dødsattest læst). |  |
 | 62 | F | Mormors mormors far | Anton Jensen | 1879–1922 | Født 18.2.1879 i Bording, søn af husmand og smed Søren Jensen og Johanne Kathrine Kristensen (dåb læst i kirkebogen). Karetmager og landbruger, i 1901 husejer på Skygge i Engesvang, senere på Bodholt i Bording. Død 25.7.1922 af tuberkulose på Hestlund i Bording, 43 år. |  |
 | 63 | F | Mormors mormors mor | Antoinette Klaudiane Jensen, f. Lauritsen | 1889–1943 | Født 19.5.1889 i Bording og voksede op på Ravnholdtlund og Ravnholdt. Gift med Anton som 20-årig. Blev gift igen efter hans død og hed siden Larsen. Død 29.3.1943 i Bording Kirkeby. |  |
 
-### 3× tipoldeforældre (generation 6, 25 af 64 pladser)
+### 3× tipoldeforældre (generation 6, 34 af 64 pladser)
 
 | Nr. | Side | Relation | Navn | År | Noter | brindt.dk |
 |---|---|---|---|---|---|---|
@@ -190,23 +236,32 @@ Nummereringen er børnenes: 1 = Karla og Bjørn. Side: J = Jeppes, F = Frederikk
 | 71 | J | Farfars farmors mormor | Ane Marie Pedersdatter | 1835–1897 | Født 9.4.1835 i Vangså, Vang sogn. Død i Klitmøller. | 2786 |
 | 88 | J | Farmors morfars farfar | Michel Jensen Hummelshøj | 1816– | Født i Stagstrup sogn. Levede af sin jordlod i Villerslev by (folketælling 1860). |  |
 | 89 | J | Farmors morfars farmor | Maren Pedersdatter | 1820– | Født i Villerslev. Børn bl.a. Magdalene, Thomas, Jens, Maren, Maren Kirstine og Ane (folketælling 1860). |  |
-| 104 | F | Morfars morfars farfar | Poul Rasmussen | ca. 1823–før 1901 | Hjulmand og husmand i Funder (folketælling 1880). Død før 1901. |  |
-| 105 | F | Morfars morfars farmor | Marie Magdalene Kirstine Rasmussen, f. Mikkelsen | ca. 1835– | Født i Kragelund sogn. Enke i Funder i 1901. Mindst fem børn. |  |
-| 106 | F | Morfars morfars morfar | Carl Nielsen |  | Inderste på Grødde Mark i Ikast (1885), siden husmand i Kølkær (1904). |  |
-| 107 | F | Morfars morfars mormor | Marie Christine Nielsen, f. Jørgensen | ca. 1864– |  |  |
-| 116 | F | Mormors farmors farfar | Niels Mortensen | ca. 1839– | Tømmermand i Sundby, Stadager sogn (folketællinger 1870 og 1890). |  |
-| 117 | F | Mormors farmors farmor | Ane Kirstine Mortensen, f. Nielsen | ca. 1836– |  |  |
-| 119 | F | Mormors farmors mormor | Maren Kirstine Pedersen | 1838– | Født 29.9.1838 i Stadager sogn. Boede hos datteren i Sundby og blev over 87 år gammel. |  |
+| 96 | F | Morfars farfars farfar | Gregers Sørensen Hammer | 1825– | Født 24.3.1825 i Alstrup, Mariager landsogn, søn af gårdmand Søren Sørensen Hammer (dåb læst i kirkebogen). Husmand, siden vejmand på Alstrup Mark. Enkemand i 1901, boede da hos sønnen Søren Christian. |  |
+| 97 | F | Morfars farfars farmor | Gjertrud Christensdatter | ca. 1832– | Født i Mariager landsogn (folketælling 1860). Mor til Jens (dåben 1865). |  |
+| 98 | F | Morfars farfars morfar | Peder Jensen Kok | 1835– | Født 16.4.1835 i Romalt, Kristrup sogn, søn af gårdmand Jens Pedersen Kok (dåb læst i kirkebogen). Slagter, siden gårdmand i Romalt. Som enkemand gift med Elisabeth Dorthea i Kristrup Kirke i december 1867. Fik i 1905 kongelig bevilling på navnet Peder Jensen Kok – samme år som datteren Kirstine. |  |
+| 99 | F | Morfars farfars mormor | Ane Marie Elisabeth Dorthea Andersen | 1843– | Født 7.12.1843 i Rostrup sogn, Hindsted herred, Aalborg amt, døbt 21.1.1844, datter af boelsmand Anders Nielsen Bak (dåb læst i kirkebogen). |  |
+| 104 | F | Morfars morfars farfar | Poul Rasmussen | 1821–før 1901 | Født 24.3.1821 i Funder, søn af selvejergårdmand Rasmus Nielsen (dåb læst i kirkebogen). Hjulkarl i Funder 1845, hjulmand i Brande 1850 (med første kone Ane Marie Christensdatter), siden hjulmand og husmand i Funder. Død før 1901. |  |
+| 105 | F | Morfars morfars farmor | Marie Magdalene Kirstine Rasmussen, f. Michelsdatter | 1835– | Født 31.3.1835 i Kragelund sogn, døbt 31.5.1835, datter af husmand Michel Michelsen (dåb læst i kirkebogen). Enke i Funder i 1901. Mindst fem børn. |  |
+| 106 | F | Morfars morfars morfar | Carl Nielsen | 1864– | Født 21.2.1864 på Grødde Mark i Ikast sogn, søn af husmand Niels Peter Andersen (dåb læst i kirkebogen). Tjenestekarl på Grødde Mark, gift 23.1.1885 i Ikast Kirke. Inderste på Grødde Mark, siden landmand i Kølkær, Rind sogn (1901). |  |
+| 107 | F | Morfars morfars mormor | Marie Christine Nielsen, f. Jørgensen | 1864– | Født 16.2.1864 i Ikast sogn, døbt 24.2.1864, datter af Jacob Jørgensen (dåb læst i kirkebogen). |  |
+| 112 | F | Mormors farfars farfar | Niels Christensen Vestergaard | 1831– | Født 29.6.1831 i Læsten sogn (Sønderlyng herred), døbt 10.7.1831 (dåb læst i kirkebogen). Tjenestekarl i Læsten. Giftede sig i 1861 med Birthe Marie Jensen, enke efter gårdmand Niels Lausen Østergaard i Ørum, og overtog dermed Østergaard-gården – sandsynligvis derfra kommer navnet Østergaard. Som enkemand gift igen 14.10.1865 i Sønderbæk Kirke med Ane Jensdatter. Død mellem 1870 og 1901. |  |
+| 113 | F | Mormors farfars farmor | Ane Jensdatter | 1838– | Født 2.10.1838 i Rejstrup, Sønderbæk sogn, døbt 11.10.1838 (dåb læst i kirkebogen). Enke i 1901, boede da hos sønnen Christen i Ørum. |  |
+| 114 | F | Mormors farfars morfar | Niels Christian Kjeldsen, født Christensen | 1841– | Født 6.10.1841 i Kølsen, Vorde sogn (Nørlyng herred), søn af inderste Christen Kjeldsen (dåb læst i kirkebogen). Gårdmand på Kokholm i Rødding sogn. Tog navnet Niels Christian Kjeldsen 30.12.1905 – samme år som svigersønnen blev Østergaard. |  |
+| 115 | F | Mormors farfars mormor | Marie Kjellerup | ca. 1846– | Fuldt navn Marie Sofie Christine Katrine Kjellerup, født i Overlund sogn ved Viborg (folketælling 1880). |  |
+| 116 | F | Mormors farmors farfar | Niels Mortensen | 1838– | Født 24.8.1838 i Sundby, Stadager sogn på Falster, søn af gårdfæster Morten Larsen (dåb læst i kirkebogen). Tømmermand, gift april 1863 i Stadager Kirke. Husmand og tømmermand i Sundby (1870, 1890). |  |
+| 117 | F | Mormors farmors farmor | Ane Kirstine Mortensen, f. Nielsen | 1835– | Født 29.9.1835 i Sundby, Stadager sogn, datter af gårdmand Niels Rasmussen (dåb læst i kirkebogen). Konfirmeret i Nørre Kirkeby 1849. |  |
+| 118 | F | Mormors farmors morfar | Ole Christian Pedersen |  | Parcellist i Nørre Kirkeby på Falster (datterens dåb 1870). |  |
+| 119 | F | Mormors farmors mormor | Maren Kirstine Pedersen, f. Rasmussen | 1838– | Kaldes Rasmussen i datterens dåb 1870. Sandsynligvis født 11.10.1838 i Sundby, Stadager sogn, datter af husmand Rasmus Hansen – i 1901 boede hun hos datteren i Sundby og blev over 87 år. |  |
 | 120 | F | Mormors morfars farfar | Jens Severin Jensen | 1830– | Født 23.2.1830 i Løkken. Matros, i 1870 skipper i Løkken. |  |
 | 121 | F | Mormors morfars farmor | Mette Marie Jensen, f. Johansen | ca. 1820– | Født i Frederikshavn. Kaldes »Hansen« i sønnens dødsregister 1908. |  |
-| 122 | F | Mormors morfars morfar | Thomas Christian Lund | ca. 1833–1897 | Fisker i Sæby, ifølge folketællingerne 1834–1880. Død 1897 i Hørby, 64 år. |  |
+| 122 | F | Mormors morfars morfar | Thomas Christian Lund | 1833–1897 | Født 15.7.1833 i Sæby, døbt 1.9.1833, søn af fisker Peder Jensen Lund og Maren Kirstine Christensdatter (dåb læst i kirkebogen). Fisker i Sæby (folketællinger 1834–1880). Død 1897 i Hørby, 64 år. |  |
 | 123 | F | Mormors morfars mormor | Jacobine Amalie Lund, f. Christensdatter | ca. 1832– | Tjenestepige i Aalborg i 1850, siden fiskerkone i Sæby. |  |
-| 124 | F | Mormors mormors farfar | Søren Jensen | 1852– | Født 24.1.1852 i Fajstrup, Lading sogn. Smedelærling i 1870, siden husmand og smed i Bording. |  |
+| 124 | F | Mormors mormors farfar | Søren Jensen | ca. 1851– | Smedelærling i Lading By i 1870, siden husmand og smed i Bording. Folketællingen 1901 siger født 24.1.1852 i Fajstrup, Lading sogn, men dåben er ikke i Lading-kirkebogen – fødselsdato eller sogn kan være forkert. |  |
 | 125 | F | Mormors mormors farmor | Johanne Kathrine Jensen, f. Kristensen | ca. 1845– | Født i Fajstrup, Lading sogn. |  |
-| 126 | F | Mormors mormors morfar | Martinus Lauritsen | 1859–1928 | Født 11.10.1859 i Serup sogn, Viborg amt. Landbruger på Ravnholdtlund og Ravnholdt i Bording, senere rentier. Død 30.3.1928 på Herning Amtssygehus. |  |
-| 127 | F | Mormors mormors mormor | Ane Lauritsen, f. Kristensen | 1864– | Født 18.8.1864 i Ikast. Mindst otte børn. Opført som barnebarn på Ravnholdtlund i 1870, så hun kan være datter af Inger Hansen og barnebarn af Hans Peder Pedersen (ikke bekræftet). |  |
+| 126 | F | Mormors mormors morfar | Martinus Lauritsen | 1859–1928 | Født 11.10.1859 på Tandskov i Serup sogn, Viborg amt, døbt 11.12.1859 (dåb læst i kirkebogen). Landbruger på Ravnholdtlund og Ravnholdt i Bording, senere rentier. Død 30.3.1928 på Herning Amtssygehus. |  |
+| 127 | F | Mormors mormors mormor | Ane Lauritsen, f. Kristensen | 1864– | Født 18.8.1864 i Ikast, døbt 4.9.1864. Moren hed Inger Hansdatter fra Bording sogn (dåb læst i kirkebogen). Mindst otte børn. |  |
 
-### 4× tipoldeforældre (generation 7, 21 af 128 pladser)
+### 4× tipoldeforældre (generation 7, 48 af 128 pladser)
 
 | Nr. | Side | Relation | Navn | År | Noter | brindt.dk |
 |---|---|---|---|---|---|---|
@@ -223,16 +278,43 @@ Nummereringen er børnenes: 1 = Karla og Bjørn. Side: J = Jeppes, F = Frederikk
 | 142 | J | Farfars farmors mormors far | Peder Christian Andersen Møller | 1799–1847 | Skipper. Druknede på Limfjorden ved Vangså. | 2773 |
 | 143 | J | Farfars farmors mormors mor | Bierte Erichsdatter Odde | 1798–1879 | Født og død i Klitmøller. | 2581 |
 | 179 | J | Farmors morfars farmors mor | Kirsten Andersdatter | 1781– | Født i Skyum sogn. Enke, boede i 1860 hos svigersønnen Michel i Villerslev. |  |
-| 240 | F | Mormors morfars farfars far | Jens Svendsen | ca. 1798– | Sandsynlig far: matros og fisker i Løkken, med Jens Severin som søn i folketællingerne 1834–50. |  |
-| 241 | F | Mormors morfars farfars mor | Kirsten Sørensdatter | ca. 1797– | Sandsynlig mor (folketællinger i Løkken). |  |
-| 244 | F | Mormors morfars morfars far | Peter Jensen Lund | ca. 1787– | Sandsynlig far: fisker i Sæby (folketællinger 1834 og 1850). |  |
-| 245 | F | Mormors morfars morfars mor | Maren Kirstine Christensdatter | ca. 1806– | Sandsynlig mor. Boede i 1860 som enke hos Thomas. |  |
-| 250 | F | Mormors mormors farmors far | Christen Sørensen | ca. 1808– | Sandsynlig far: inderste og daglejer i Fajstrup, Lading sogn (1845, 1850). |  |
-| 251 | F | Mormors mormors farmors mor | Ane Cathrine Nielsdatter | ca. 1812– | Sandsynlig mor. |  |
-| 252 | F | Mormors mormors morfars far | Lauritz Andersen | ca. 1822– | Husmand på Tandskov i Serup sogn, født i Hinge- eller Vinderslev-egnen. Nævnt som far i Martinus' dødsregister 1928. |  |
-| 253 | F | Mormors mormors morfars mor | Mette Claudine Pedersdatter | ca. 1823– | Født i Snejbjerg, Ringkøbing amt. |  |
+| 192 | F | Morfars farfars farfars far | Søren Sørensen Hammer | ca. 1788– | Gårdmand i Alstrup, Mariager landsogn. Som enkemand gift 26.4.1822 i Mariager Kirke, 34 år (vielse læst i kirkebogen). Husmand i Alstrup i 1834, gift tredje gang med Ane Olesdatter. |  |
+| 193 | F | Morfars farfars farfars mor | Mette Marie Gregersdatter | ca. 1800–ca. 1830 | Pige i Mariager, 22 år ved brylluppet 1822. Hendes far Gregers var død, og moren var gift igen med bager N. Pedersen i Mariager (vidne ved brylluppet). Død før 1834. |  |
+| 196 | F | Morfars farfars morfars far | Jens Pedersen Kok |  | Gårdmand i Romalt, Kristrup sogn. Levede i 1867, da han var vidne ved sønnens bryllup. |  |
+| 197 | F | Morfars farfars morfars mor | Karen Marie Pedersdatter |  | Romalt, Kristrup sogn. Mor til Peder (dåben 1835). |  |
+| 198 | F | Morfars farfars mormors far | Anders Nielsen Bak | ca. 1806– | Boelsmand i Stenstrup, Rostrup sogn (1834). Far til Elisabeth Dorthea (dåben 1843). |  |
+| 199 | F | Morfars farfars mormors mor | Kirsten Sørensdatter | ca. 1804– | Mor til Elisabeth Dorthea (dåben 1843). På gården boede i 1834 aftægtskonen Birthe Lorensdatter (f. ca. 1776), måske en af forældrene. |  |
+| 208 | F | Morfars morfars farfars far | Rasmus Nielsen | –før 1840 | Selvejergårdmand i Funder By. Far til Poul (dåben 1821). |  |
+| 209 | F | Morfars morfars farfars mor | Kirsten Pedersdatter | ca. 1780– | Født i Kragelund sogn. Enke og ejer af gården i Funder 1840, aftægtskone 1845. Mor til Poul (dåben 1821). |  |
+| 210 | F | Morfars morfars farmors far | Michel Michelsen | –før 1840 | Husmand i Kragelund sogn. Far til Marie Magdalene Kirstine (dåben 1835). |  |
+| 211 | F | Morfars morfars farmors mor | Maren Laursdatter | ca. 1796– | Født i Balle sogn. Enke i Kragelund 1840 og 1845. Mor til Marie Magdalene Kirstine (dåben 1835). |  |
+| 212 | F | Morfars morfars morfars far | Niels Peter Andersen |  | Husmand og væver på Grødde Mark, Ikast sogn. Far til Carl (dåben 1864). |  |
+| 213 | F | Morfars morfars morfars mor | Ane Marie Christensdatter | 1826– | Mor til Carl (dåben 1864). Ifølge folketællingen 1901 født 22.8.1826 i Rind; enke, boede hos Carl i Kølkær. |  |
+| 214 | F | Morfars morfars mormors far | Jacob Jørgensen | ca. 1837– | Tjenestekarl på Vaadegaard, gift 1863 i Ikast Kirke, 26 år (vielse læst i kirkebogen). Daglejer på Fjederholdt i Rind sogn (1870), husmand på Grødde Mark (1885). |  |
+| 215 | F | Morfars morfars mormors mor | Ane Sørensdatter | ca. 1844– | Født i Ikast sogn. Tjenestepige i Vaadde, gift med Jacob 1863, 19 år. |  |
+| 224 | F | Mormors farfars farfars far | Christen Christensen Vestergaard | ca. 1784– | Gårdmand i Læsten, født i Vorning (folketællinger 1834–1850). Far til Niels (dåben 1831). |  |
+| 225 | F | Mormors farfars farfars mor | Dorthe Nielsdatter | ca. 1792–ca. 1835 | Mor til Niels (dåben 1831). Død før 1840. |  |
+| 226 | F | Mormors farfars farmors far | Jens Jensen Smed | ca. 1806– | Gårdmand i Rejstrup, Sønderbæk sogn, født i Nørbæk. Far til Ane (dåben 1838). |  |
+| 227 | F | Mormors farfars farmors mor | Ane Thomasdatter | ca. 1810–1845/50 | Født i Sønderbæk. Mor til Ane (dåben 1838). |  |
+| 228 | F | Mormors farfars morfars far | Christen Kjeldsen | ca. 1797– | Inderste, siden smed i Kølsen, Vorde sogn (1845). Far til Niels Christian (dåben 1841). |  |
+| 229 | F | Mormors farfars morfars mor | Ane Jensdatter | ca. 1802– | Født i Vorde. Mor til Niels Christian (dåben 1841). |  |
+| 232 | F | Mormors farmors farfars far | Morten Larsen |  | Gårdmand og gårdfæster i Sundby, Stadager sogn. Far til Niels Mortensen (dåben 1838). |  |
+| 233 | F | Mormors farmors farfars mor | Anne Rasmusdatter |  | Mor til Niels Mortensen (dåben 1838). |  |
+| 234 | F | Mormors farmors farmors far | Niels Rasmussen | ca. 1796– | Gårdmand i Sundby, Stadager sogn, sandsynligvis født i Eskilstrup. Far til Ane Kirstine (dåben 1835). Enkemand i 1855. |  |
+| 235 | F | Mormors farmors farmors mor | Bodil Rasmusdatter | –før 1855 | Mor til Ane Kirstine (dåben 1835). |  |
+| 238 | F | Mormors farmors mormors far | Rasmus Hansen |  | Muligvis Maren Kirstines far: husmand i Sundby, Stadager sogn. |  |
+| 239 | F | Mormors farmors mormors mor | Anne Nielsdatter |  | Muligvis Maren Kirstines mor. |  |
+| 240 | F | Mormors morfars farfars far | Jens Svendsen | ca. 1797–1854 | Kirkematros i Løkken, gift 17.4.1821 i Furreby Kirke, 24 år (vielse læst i kirkebogen). Siden husmand, søfarende og fisker i Løkken. Død 18.4.1854 i Furreby sogn, 54 år. |  |
+| 241 | F | Mormors morfars farfars mor | Kirsten Sørensdatter Kodal | ca. 1797– | Tjenestepige i Løkken, gift med Jens Svendsen 1821, 24 år (vielse læst i kirkebogen). |  |
+| 244 | F | Mormors morfars morfars far | Peter Jensen Lund | ca. 1787–før 1860 | Fisker på Strandgade i Sæby (1834, 1850). Far til Thomas Christian (dåben 1833). |  |
+| 245 | F | Mormors morfars morfars mor | Maren Kirstine Christensdatter | ca. 1806– | Mor til Thomas Christian (dåben 1833). Boede i 1860 som enke hos sønnen. |  |
+| 250 | F | Mormors mormors farmors far | Christen Sørensen | ca. 1808– | Usikker: inderste og daglejer i Fajstrup, Lading sogn (1845). Ikke bekræftet som Johanne Kathrines far. |  |
+| 251 | F | Mormors mormors farmors mor | Ane Cathrine Nielsdatter | ca. 1812– | Usikker (se Christen Sørensen). |  |
+| 252 | F | Mormors mormors morfars far | Laurids Andersen | ca. 1821– | Husmand på Tandskov i Serup sogn, født i Hinge sogn. Far til Martinus (dåben 1859). Muligvis den Laust, der blev født 27.3.1821 i Hingeballe, Hinge sogn. |  |
+| 253 | F | Mormors mormors morfars mor | Mette Claudiane Pedersdatter | ca. 1823– | Født i Snejbjerg, Ringkøbing amt. Mor til Martinus (dåben 1859). |  |
+| 255 | F | Mormors mormors mormors mor | Inger Hansdatter | ca. 1841– | Mor til Ane (dåben 1864). Fra Bording sogn, måske datter af Hans Peder Pedersen på Ravnholdtlund. |  |
 
-### 5× tipoldeforældre (generation 8, 20 af 256 pladser)
+### 5× tipoldeforældre (generation 8, 26 af 256 pladser)
 
 | Nr. | Side | Relation | Navn | År | Noter | brindt.dk |
 |---|---|---|---|---|---|---|
@@ -256,6 +338,12 @@ Nummereringen er børnenes: 1 = Karla og Bjørn. Side: J = Jeppes, F = Frederikk
 | 285 | J | Farfars farmors mormors farmor | Inger Christensdatter Odde | 1774–1805 |  | 1181 |
 | 286 | J | Farfars farmors mormors morfar | Erich Christensen Odde | 1770–1844 | Matros, husmand og fisker. | 2580 |
 | 287 | J | Farfars farmors mormors mormor | Anne Marie Christensdatter Møll | 1762–1841 |  |  |
+| 384 | F | Morfars farfars farfars farfar | Søren Jensen Hammer | ca. 1753– | Selvejer-gårdmand i Alstrup, Mariager landsogn (folketælling 1801). »Søren Hammer, brudgommens fader« var vidne ved sønnens bryllup 1822. |  |
+| 385 | F | Morfars farfars farfars farmor | Kirsten Sørensdatter | ca. 1761– | Sandsynlig mor: Søren Jensen Hammers kone i 1801, med sønnen Søren på 12 år. |  |
+| 482 | F | Mormors morfars farfars morfar | Søren Nielsen | ca. 1755– | Sandsynlig far: gårdmand i Lyngby sogn, Børglum herred, med datteren Kirsten på 4 år (folketælling 1801). |  |
+| 483 | F | Mormors morfars farfars mormor | Johanne Jensdatter | ca. 1763– | Sandsynlig mor: Sørens kone i 1801, og i 1834 enke hos Jens Svendsen og Kirsten i Løkken. |  |
+| 504 | F | Mormors mormors morfars farfar | Anders Nielsen |  | Muligvis Laurids' far: gårdmand i Hingeballe, Hinge sogn (dåben af en Laust 1821, ikke bekræftet). |  |
+| 505 | F | Mormors mormors morfars farmor | Mette Marie Laustdatter |  | Muligvis Laurids' mor (Hingeballe, Hinge sogn). |  |
 
 ### 6× tipoldeforældre (generation 9, 22 af 512 pladser)
 
