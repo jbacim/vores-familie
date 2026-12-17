@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f3328">
+<title>Vores familie</title>
+<meta name="description" content="Karla og Bjørns stamtræ – en julegave til Frederikke, 2026.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M4 40a28 28 0 0 1 56 0Z' fill='%231d5c48'/%3E%3Cpath d='M32 40V12a28 28 0 0 1 28 28Z' fill='%23b8324a'/%3E%3Ccircle cx='32' cy='40' r='9' fill='%23d9a441'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,500&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --deep:#0f3328;--deep2:#174536;--cream:#f7f2e7;--paper:#fffdf8;--ink:#1a2620;--mute:#5d6b64;--line:#e4ddcc;
+ --fir:#2a7a5f;--fir2:#7fc4a6;--berry:#b8324a;--berry2:#ee8f9f;--gold:#d9a441;--gold2:#f1d08a;
+ --r:16px;--safe-b:env(safe-area-inset-bottom,0px)
+}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.08;margin:0;font-weight:700}
+p{margin:0}
+a{color:var(--fir)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.eyebrow{font:600 12px/1 Archivo,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+section{padding:56px 0}
+.h2{font-size:clamp(30px,7vw,46px);font-weight:900;margin:10px 0 12px}
+.lead{font-size:17px;color:var(--mute);max-width:62ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* cover */
+.cover{background:radial-gradient(120% 80% at 50% 0%,var(--deep2),var(--deep) 60%);color:var(--cream);min-height:100svh;display:flex;flex-direction:column;justify-content:center;position:relative;overflow:hidden;padding:48px 0 calc(40px + var(--safe-b))}
+.snow{position:absolute;inset:0;pointer-events:none}
+.snow i{position:absolute;top:-10px;width:5px;height:5px;border-radius:50%;background:#fff;opacity:.55;animation:fall linear infinite}
+@keyframes fall{to{transform:translate3d(var(--dx,20px),110svh,0)}}
+.cover .wrap{position:relative;text-align:center}
+.cover .to{font-family:Fraunces,serif;font-style:italic;font-size:19px;color:var(--gold2)}
+.cover h1{font-size:clamp(56px,17vw,128px);font-weight:900;letter-spacing:-.02em;margin:10px 0 6px}
+.cover h1 em{font-style:italic;font-weight:500;color:var(--gold)}
+.cover .names{font-size:18px;opacity:.9}
+.cover .names b{color:#fff}
+.mini{width:min(330px,82vw);margin:28px auto 8px;display:block}
+.cover .facts{display:flex;justify-content:center;gap:10px 26px;flex-wrap:wrap;margin-top:14px}
+.cover .facts div{text-align:center}
+.cover .facts b{display:block;font:900 30px/1 Fraunces,serif;color:#fff}
+.cover .facts span{font-size:13px;opacity:.75}
+.down{display:inline-flex;align-items:center;gap:8px;margin-top:30px;color:var(--cream);text-decoration:none;border:1px solid #ffffff40;border-radius:999px;padding:12px 22px;font-weight:600}
+.down:active{transform:scale(.97)}
+
+/* letter */
+.letter{background:var(--paper)}
+.letter .card{max-width:640px;margin:0 auto;text-align:center}
+.letter p{font-family:Fraunces,serif;font-size:clamp(20px,5vw,26px);line-height:1.45;font-weight:500}
+.letter .sig{font-family:Archivo,sans-serif;font-size:15px;color:var(--mute);margin-top:18px}
+
+/* family today */
+.today .core{background:var(--deep);color:var(--cream);border-radius:22px;padding:26px 20px;text-align:center;margin-top:18px}
+.today .pair{font:700 clamp(22px,6vw,30px)/1.2 Fraunces,serif}
+.today .pair i{color:var(--gold);font-style:normal}
+.kids{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:16px}
+.kids span{background:var(--gold);color:var(--deep);border-radius:999px;padding:9px 20px;font-weight:600;font-size:17px}
+.around{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:12px}
+.hh{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;border-left:5px solid var(--fir)}
+.hh.b{border-left-color:var(--berry)}
+.hh h3{font-size:19px}
+.hh p{margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:14px;font-weight:600}
+
+/* fan */
+.fan{background:var(--deep);color:var(--cream)}
+.fan .lead{color:#cfdcd5}
+.fanbox{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:16px}
+@media(max-width:820px){.fanbox{grid-template-columns:minmax(0,1fr);gap:14px}}
+.scroller{overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;border-radius:12px;scrollbar-width:thin}
+#fan{display:block;width:100%;touch-action:pan-x pan-y}
+#fan path{cursor:pointer;stroke:var(--deep);stroke-width:.7;transition:opacity .15s}
+#fan path.sel{stroke:#fff;stroke-width:2.5}
+#fan path:focus{outline:none;stroke:var(--gold);stroke-width:2.5}
+#fan text{font:600 11px Archivo,sans-serif;fill:#fff;pointer-events:none}
+#fan text.c{font:900 15px Fraunces,serif;fill:var(--deep)}
+.tools{display:flex;align-items:center;gap:8px;margin:10px 0 0;flex-wrap:wrap}
+.tools button{font:600 15px Archivo,sans-serif;background:#ffffff14;color:#fff;border:1px solid #ffffff30;border-radius:999px;min-width:44px;height:40px;padding:0 14px;cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--gold);color:var(--deep);border-color:var(--gold)}
+.tools .hint{font-size:13px;opacity:.7}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;opacity:.85;margin-top:10px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.pick{background:#ffffff0d;border:1px solid #ffffff22;border-left:4px solid var(--gold);border-radius:14px;padding:16px 18px;scroll-margin-top:16px}
+.pick .rel{color:var(--gold2);font-weight:600;font-size:14px}
+.pick h3{font-size:26px;color:#fff;margin:4px 0}
+.pick .y{font-weight:600;color:var(--gold2)}
+.pick p{margin-top:6px;color:#e3ece7}
+.pick a{color:var(--fir2);font-size:14px}
+
+/* stories */
+.tabs{display:flex;gap:8px;margin:18px 0 6px;position:sticky;top:0;z-index:3;background:var(--cream);padding:10px 0}
+.tabs button{flex:1;font:600 15px Archivo,sans-serif;padding:12px 10px;border-radius:999px;border:2px solid var(--fir);background:transparent;color:var(--fir);cursor:pointer}
+.tabs button.b{border-color:var(--berry);color:var(--berry)}
+.tabs button[aria-selected=true]{background:var(--fir);color:#fff}
+.tabs button.b[aria-selected=true]{background:var(--berry);color:#fff}
+.side{display:none}
+.side.on{display:block}
+.side .where{color:var(--mute);font-size:14px;margin:4px 0 6px}
+.story{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:18px 20px;margin-top:12px;position:relative}
+.story .num{font:900 13px Archivo,sans-serif;color:var(--fir);letter-spacing:.1em;text-transform:uppercase}
+.side.b .story .num{color:var(--berry)}
+.story h3{font-size:22px;margin:4px 0 6px}
+.stories{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 14px}
+
+/* timeline */
+.tl{position:relative;margin-top:20px;padding-left:28px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl li{list-style:none;position:relative;padding:0 0 22px}
+.tl li::before{content:"";position:absolute;left:-26px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--fir)}
+.tl li.b::before{border-color:var(--berry)}
+.tl li.g::before{background:var(--gold);border-color:var(--gold)}
+.tl b{font:900 20px Fraunces,serif;display:block}
+.tl ol{margin:0;padding:0}
+
+/* generations */
+.gens{background:var(--paper)}
+.filter{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 4px}
+.filter input{flex:1 1 100%;font:16px Archivo,sans-serif;padding:12px 16px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink)}
+.filter button{font:600 14px Archivo,sans-serif;padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.filter button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+details.gen{border-top:1px solid var(--line)}
+details.gen summary{list-style:none;cursor:pointer;padding:16px 2px;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+details.gen summary::-webkit-details-marker{display:none}
+details.gen summary h3{font-size:21px;flex:1}
+details.gen summary span{font-size:13px;color:var(--mute);white-space:nowrap}
+details.gen summary::after{content:"+";font:500 26px/1 Fraunces,serif;color:var(--mute)}
+details.gen[open] summary::after{content:"–"}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;padding-bottom:18px}
+.c{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;border-left:4px solid var(--fir)}
+.c.m{border-left-color:var(--berry)}
+.c .r{font-size:12.5px;color:var(--mute);display:block}
+.c b{display:block;font-size:17px;line-height:1.25;margin-top:2px}
+.c .y{font-weight:600;font-size:14px}
+.c p{margin-top:4px;font-size:14px}
+.c a{font-size:13px}
+.c.hit{outline:3px solid var(--gold)}
+.empty{color:var(--mute);padding:10px 0 20px}
+
+/* open */
+.open{background:var(--deep);color:var(--cream)}
+.open ol{padding-left:1.2em;max-width:72ch}
+.open li{margin:12px 0}
+.open b{color:var(--gold2)}
+footer{background:var(--deep);color:#b9cbc2;font-size:14px;padding:0 0 calc(40px + var(--safe-b))}
+footer .wrap{border-top:1px solid #ffffff22;padding-top:24px}
+footer a{color:var(--fir2)}
+</style>
+</head>
+<body>
+
+<header class="cover" id="top">
+<div class="snow" aria-hidden="true" id="snow"></div>
+<div class="wrap">
+<div class="to">Til Frederikke · Glædelig jul 2026</div>
+<h1>Vores <em>familie</em></h1>
+<p class="names">Karla og Bjørns stamtræ – <b>Badstue</b> &amp; <b>Vestbo Gregersen</b></p>
+<svg class="mini" id="mini" viewBox="0 0 330 172" aria-hidden="true"></svg>
+<div class="facts"><div><b id="sN">–</b><span>personer</span></div><div><b id="sG">–</b><span>generationer</span></div><div><b id="sY">–</b><span>ældste fødselsår</span></div></div>
+<a class="down" href="#brev">Åbn gaven ↓</a>
+</div>
+</header>
+
+<section class="letter" id="brev"><div class="wrap"><div class="card">
+<div class="eyebrow">Kære Frederikke</div>
+<p style="margin-top:14px">Bag Karla og Bjørn står skippere fra Thy og fyrskibsfolk fra Løkken, gartnere, smede og karetmagere, husmænd og en sognefoged, der blev kaldt »Sheriffen fra Romalt«.</p>
+<p style="margin-top:14px">Her er de, så langt tilbage vi kunne finde dem.</p>
+<div class="sig">Glædelig jul · Jeppe</div>
+</div></div></section>
+
+<section class="today"><div class="wrap">
+<div class="eyebrow">I dag</div>
+<h2 class="h2">Os fire</h2>
+<div class="core"><div class="pair">Jeppe Badstue <i>&amp;</i> Frederikke Vestbo Gregersen</div><div class="kids"><span>Karla Vestbo Badstue</span><span>Bjørn Vestbo Badstue</span></div></div>
+<div class="around">
+<div class="hh"><h3>Farmor og farfar</h3><p>Tove Irene Badstue, født Poulsen, og Per Badstue</p></div>
+<div class="hh b"><h3>Mormor og morfar</h3><p>Agnes Vestbo og Bjarne Gregersen</p></div>
+<div class="hh"><h3>Onkel Mikkels familie</h3><p>Mikkel Badstue og Pernille Mølgaard Pedersen</p><div class="chips"><span>Stella</span><span>Nora</span></div></div>
+</div>
+</div></section>
+
+<section class="fan" id="vifte"><div class="wrap">
+<div class="eyebrow">Anetavlen</div>
+<h2 class="h2">Hele viften</h2>
+<p class="lead">Karla og Bjørn står i midten. Hver ring er en generation længere tilbage – fars slægt til venstre, mors til højre. Tryk på et felt, og zoom ind for at se de yderste ringe.</p>
+<div class="fanbox">
+<div>
+<div class="scroller" id="scroller"><svg id="fan" role="img" aria-label="Vifteformet anetavle med Karla og Bjørn i midten"></svg></div>
+<div class="tools"><button type="button" data-z="1" aria-pressed="true">1×</button><button type="button" data-z="2" aria-pressed="false">2×</button><button type="button" data-z="3.5" aria-pressed="false">3½×</button><span class="hint" id="zhint">Stryg sidelæns, når der er zoomet ind</span></div>
+<div class="key"><span><i style="background:var(--fir)"></i>Jeppes slægt</span><span><i style="background:var(--berry)"></i>Frederikkes slægt</span><span><i style="background:#ffffff26"></i>Ikke fundet endnu</span></div>
+</div>
+<div class="pick" id="pick" aria-live="polite"><span class="rel">Tryk på et felt i viften</span><h3>Karla og Bjørn</h3><p>Hver plads i viften er en ane. Jo længere ude, jo længere tilbage i tiden – de yderste ringe går tilbage til 1600-tallet.</p></div>
+</div>
+</div></section>
+
+<section class="two" id="historier"><div class="wrap">
+<div class="eyebrow">Historierne</div>
+<h2 class="h2">To slægter mødes</h2>
+<div class="tabs" role="tablist">
+<button type="button" role="tab" aria-selected="true" data-t="f">Jeppes side</button>
+<button type="button" role="tab" aria-selected="false" data-t="b" class="b">Frederikkes side</button>
+</div>
+<div class="side on" id="side-f">
+<div class="where">Badstue og Poulsen · Thy: Thisted, Sennels, Hurup, Stagstrup, Hannæs og Klitmøller</div>
+<div class="stories">
+<div class="story"><div class="num">1610</div><h3>Navnet er et hus på Hannæs</h3><p>Badstue var to-tre små ejendomme ved Skårup nord for Øsløs – »Badstuffuenn« i 1610. Senest 1733 kom krejlerskipper Christen Pedersen Badstue dertil. Han sejlede Limfjorden rundt i en flad kåg og solgte sild, potter og træsko, og blev en velhavende mand.</p></div>
+<div class="story"><div class="num">1600-tallet</div><h3>Skippere i Klitmøller</h3><p>Ad farmors gren går slægten ud til Klitmøller ved Vesterhavet, hvor skippere og skudeejere sejlede tilbage til 1600-tallet. Familierne giftede sig ind i hinanden, så skudeejer Christen Christensen Drasbech er børnenes ane ad hele fem linjer. En af anerne druknede på Limfjorden i 1847.</p></div>
+<div class="story"><div class="num">1880'erne</div><h3>Badstue bliver et efternavn</h3><p>Christens sønnesøn, skipper Lars Badstue, blev kromand på Østerild Kro. Navnet gik videre gennem hans datter Inger Kirstine, og hendes sønnebørn tog det op som efternavn i 1880'erne.</p></div>
+<div class="story"><div class="num">1831</div><h3>En svensk tipoldefar</h3><p>Johannes Petterson, født 1831 i Sverige, kom til Thy og blev husmand og gartner. Hans barnebarn Johannes blev opkaldt efter ham.</p></div>
+<div class="story"><div class="num">1891</div><h3>En slægt af gartnere</h3><p>Niels Christian Pedersen fra Østerild var handelsgartner i Tingstrup, og alle hans otte børn fik navnet Badstue. Sønnerne Johannes og Anker førte gartneriet videre.</p></div>
+<div class="story"><div class="num">1933</div><h3>Mormor Elna fra Stagstrup</h3><p>Elna Kirstine Mikkelsen Hummelshøj blev født i Stagstrup – samme sogn som Herluf. Hummelshøj-navnet kommer fra en gravhøj ved Skyumvej, og slægten har boet i Villerslev, Elsted og Skyum siden 1700-tallet.</p></div>
+<div class="story"><div class="num">1950'erne</div><h3>Morfar Herlufs busser</h3><p>Herluf August Poulsen voksede op på en gård i Stagstrup. Fra 1950'erne til 1980'erne kørte hans busser fra Hurup.</p></div>
+<div class="story"><div class="num">1957</div><h3>Farfar Arne og farmor Grethe</h3><p>Arne, født 1931 i Tingstrup, var bankfuldmægtig og gift med Grethe Lilian fra 1957.</p></div>
+</div>
+</div>
+<div class="side b" id="side-b">
+<div class="where">Gregersen, Vestbo og Østergaard · Randers, Mariager, Tarm, Lolland og Sinding</div>
+<div class="stories">
+<div class="story"><div class="num">1890</div><h3>Fyrskibsmanden fra Løkken</h3><p>Jens Johan Julius Jensen blev født i Løkken i 1853, søn af en skipper. I 1890 var han styrmand på fyrskibet »Skagens Rev«, siden fyrskibsfører. Familien tog navnet Vestbo, flyttede til Frederiksberg og var metodister.</p></div>
+<div class="story"><div class="num">1954</div><h3>Husmændenes formand</h3><p>Sønnen Emanuel var københavnerdreng, men forlod som 16-årig sin læreplads for at blive landarbejder i Jylland. Han blev husmand i Foersum ved Tarm og endte som formand for De samvirkende jydske Husmandsforeninger – med egen artikel i Dansk Biografisk Leksikon.</p></div>
+<div class="story"><div class="num">1909</div><h3>Karetmagerens datter</h3><p>Hans kone Agnes Johanne var datter af karetmager Anton Jensen på Bodholt i Bording. Anton døde allerede i 1922 af tuberkulose, kun 43 år.</p></div>
+<div class="story"><div class="num">1917</div><h3>Vestjyden der endte på Lolland</h3><p>Verners far, Niels Christian Østergaard, blev født i Ørum ved Skive. Som 22-årig drog han til Sjælland som karl, blev fodermester på Falster og fandt Ingeborg, tømrermesterens datter fra Sundby. De blev statshusmænd ved Bandholm, hvor Verner kom til verden i 1932.</p></div>
+<div class="story"><div class="num">1932</div><h3>Mormor og morfar i Sinding</h3><p>Grete Vestbo og Verner Østergaard blev født samme år, hun ved Tarm og han på Lolland. De endte i Sinding nordvest for Silkeborg og ligger begravet ved Sinding Kirke.</p></div>
+<div class="story"><div class="num">1902</div><h3>»Sheriffen fra Romalt«</h3><p>Magnus Gregersen blev født på Aarslev Præstegaard, hvor hans far var forpagter. Han drev siden et mindre landbrug i Romalt ved Randers og var i en årrække sognefoged – deraf kælenavnet.</p></div>
+<div class="story"><div class="num">1958</div><h3>Farmor Else og farfar Jørgen</h3><p>Else voksede op i Mariager, hvor forældrene havde mælkeudsalg. Hendes far Oscar var en Ikast-dreng, hvis familie havde gården Louiselund ved Mariager. Else mødte Jørgen fra Romalt til Venstres ungdomsballer – de bedste fester – og de blev gift i 1958. Hun nåede at møde sit oldebarn Karla.</p></div>
+</div>
+</div>
+</div></section>
+
+<section class="time" style="background:var(--paper)"><div class="wrap">
+<div class="eyebrow">Gennem 400 år</div>
+<h2 class="h2">Tidslinjen</h2>
+<ol class="tl">
+<li><b>1610</b>Stedet »Badstuffuenn« på Hannæs nævnes første gang.</li>
+<li><b>ca. 1630</b>De ældste kendte aner bliver født blandt skipperne i Klitmøller.</li>
+<li><b>1733</b>Krejlerskipper Christen Pedersen Badstue er kommet til Øsløs Badstue.</li>
+<li><b>1784</b>Hans søn Niels får som 18-årig skøde på fødehjemmet.</li>
+<li><b>1831</b>Johannes Petterson bliver født i Sverige – siden gartner i Thy.</li>
+<li><b>1847</b>En af skipperne fra Klitmøller drukner på Limfjorden.</li>
+<li class="b"><b>1853</b>Jens Johan Julius Jensen, senere Vestbo, bliver født i Løkken.</li>
+<li><b>1880'erne</b>Badstue bliver et efternavn.</li>
+<li class="b"><b>1890</b>J.J.J. er styrmand på fyrskibet »Skagens Rev«.</li>
+<li class="b"><b>1896</b>Emanuel Vestbo bliver født i Frederikshavn.</li>
+<li class="b"><b>1902</b>Magnus Gregersen bliver født på Aarslev Præstegaard.</li>
+<li class="b"><b>1917</b>Niels Christian Østergaard drager fra Ørum til Sjælland som karl.</li>
+<li class="b"><b>1927</b>Emanuel og Agnes Johanne bliver gift.</li>
+<li class="b"><b>1932</b>Grete Vestbo og Verner Østergaard bliver født.</li>
+<li><b>1953</b>Herluf og Elna bliver gift i Stagstrup Kirke.</li>
+<li class="b"><b>1958</b>Jørgen og Else bliver gift.</li>
+<li class="g"><b>I dag</b>Karla og Bjørn – hvor de to slægter mødes.</li>
+</ol>
+</div></section>
+
+<section class="gens" id="aner"><div class="wrap">
+<div class="eyebrow">Alle anerne</div>
+<h2 class="h2">Generation for generation</h2>
+<p class="lead">Set fra Karla og Bjørn. Søg efter et navn eller et sted, eller vis kun den ene side.</p>
+<div class="filter"><input id="q" type="search" placeholder="Søg fx Klitmøller, smed, Vestbo …" aria-label="Søg i anerne"><button type="button" data-s="0" aria-pressed="true">Alle</button><button type="button" data-s="1" aria-pressed="false">Jeppes</button><button type="button" data-s="2" aria-pressed="false">Frederikkes</button></div>
+<div id="gens"></div>
+</div></section>
+
+<section class="open"><div class="wrap">
+<div class="eyebrow">Fortsættes …</div>
+<h2 class="h2">Et stamtræ bliver aldrig færdigt</h2>
+<p class="lead" style="color:#cfdcd5">De næste spor at følge:</p>
+<ol>
+<li><b>Marie Hansen (født 18.1.1909):</b> Elses mor. Hvor kom hun fra, og hvor blev hun og Oscar gift i 1933? Kirkebogen skriver noget i retning af »Rarup«.</li>
+<li><b>Petrea Gregersen (1902–1974):</b> Jørgens mor. Hendes pigenavn og forældre.</li>
+<li><b>Vestbo-navnet:</b> Hvornår blev Jensen til Vestbo, og hvor blev J.J.J. og Jensine gift omkring 1878?</li>
+<li><b>Verner Østergaard:</b> Bekræft at Sinding-Verner er ham fra Bandholm – havde han storesøskende Anna Marie, Niels Knud, Inge Margrethe og Kjeld?</li>
+<li><b>Badstue-stamfaren:</b> Var Christen Pedersen Badstue søn af Peder Jensen i Rolighed, eller er hans herkomst ukendt?</li>
+<li><b>Længere tilbage i Thy:</b> Hummelshøj, Gundgaard, Frederiksen og farverfamilien fra Morup Mølle.</li>
+</ol>
+</div></section>
+<footer><div class="wrap">
+<p>Kilder: kirkebøger og folketællinger via Danish Family Search og Rigsarkivet, Dansk Biografisk Leksikon, Kraks Blå Bog, badstue.me, bogen »Slægten Badstue« (2002), Erik Brindts slægtsside brindt.dk, gravsten på dk-gravsten og sepper.dk samt familiens egne erindringer. Data før ca. 1890 bør altid tjekkes mod kirkebøgerne.</p>
+<p style="margin-top:10px">Lavet med kærlighed til jul 2026. <a href="#top">Til toppen ↑</a></p>
+</div></footer>
+
+<script>
+{
+// Jeppe-numbering (Jeppe = 1)
+const DJ=[
+[2,"Per Badstue","",""],
+[3,"Tove Irene Badstue, f. Poulsen","",""],
+[4,"Arne Badstue","1931–2010","Bankfuldmægtig. Født 30.7.1931 i Tingstrup, Thisted Landsogn. Døbt i Thisted Kirke. Bisat fra Sennels Kirke, Thisted Vestre Kirkegård.","2822"],
+[5,"Grethe Lilian Badstue, f. Nielsen","1934–2008","Født 25.5.1934 i Tingstrup. Gift med Arne 10.8.1957 i Tilsted Kirke. Død i Sennels. Står i folketællingen 1940 med søskende, bl.a. Konny Nielsen (MyHeritage).","2822"],
+[6,"Herluf August Poulsen","1927–2026","Født 28.8.1927 i Stagstrup sogn. Vognmand: ruten Hurup–Thisted og turistbusser, ca. 1955–1996 (busarkivet.dk). Begravet i Hurup. Folketælling 1930: hos forældrene i Stagstrup med søskende Karen Rita, Niels Kristian, Anders Hausgaard og Frida."],
+[7,"Elna Kirstine Poulsen, f. Mikkelsen Hummelshøj","1933–2021","Født 2.6.1933 i Stagstrup og døbt 25.6.1933 (kirkebogen siger 1933, ikke 1931). Gift med Herluf 27.6.1953 i Stagstrup. Død i februar 2021, begravet i Hurup."],
+[14,"Emil Mikkelsen Hummelshøj","1897–","Født 13.10.1897 i Elsted, Snedsted sogn. Håndværker (bødker?) i Stagstrup. Navnet Hummelshøj kommer fra en fredet gravhøj og et hus, »Hummelshøjhuset«, på Skyumvej mellem Vildsund og Skyum, hvor beboeren i 1700-tallet fik tilnavnet Hummelshøj (Sydthy Årbog 2018). Gift med Jenny 12.10.1930 i Hørdum (Elnas dåb, Stagstrup kirkebog 1933)."],
+[15,"Jenny Jørgine Hummelshøj, f. Frederiksen","1911–","Født 18.3.1911."],
+[12,"Christen Henning Poulsen","1892–","Født 12.8.1892 i Stagstrup. Voksede op i Søndre Skjoldborg. Landmand i Stagstrup (folketælling 1930)."],
+[13,"Astrid Marie Poulsen","1899–","Husmor i Stagstrup (folketælling 1930)."],
+[16,"Niels Christian Pedersen","1861–1933","Født 12.3.1861 i Østerild, død 23.6.1933 på Australiasminde i Tingstrup. Gartner, senere gårdejer og handelsgartner. Købte Australiasminde i 1899. Hans børn fik alle navnet Badstue: Ingeborg, Peter, Johannes, Dagmar, Aksel, Anker, Gudrun og Harald (folketællinger 1890–1906). Boede i 1930 som enkemand hos sønnen Johannes."],
+[17,"Ane Marie Pedersen, f. Petterson","1860–1926","Født 28.7.1860 i Østerild, datter af svenskfødte Johannes Petterson. Død 12.2.1926 på Australiasminde (badstue.me, folketællinger 1890–1906)."],
+[8,"Johannes Pedersen Badstue","1891–1971","Gartner. Født 30.6.1891 i Hov, Sennels sogn. Boede i 1930 på Australiasminde i Tingstrup og i 1950 på Dragsbækvej 6 i Thisted. I Kraks Vejviser 1923 drev han Gartneriudsalget Danmark sammen med Anker Pedersen Badstue, måske en bror.","2819"],
+[9,"Hansine Hansen","1897–","Født 4.3.1897 i Kronens Hede, Vang sogn. Gift med Johannes 19.10.1922 i Thisted Kirke.","2819"],
+[18,"Christian Hansen","1861–1946","Arbejdsmand. Født 25.9.1861 i Hjardal, Øster Vandet sogn. Død 29.12.1946 i Thisted som aldersrentenyder på Dragsbækvej 6.","2799"],
+[19,"Kirstine Marie Hausgaard","1865–1940","Født i Klitmøller. Gift med Christian 8.6.1886 i Klitmøller Kirke.","2792"],
+[38,"Peder Christian Hausgaard","1837–1914","Postkører, senere handelsmand. Født 16.10.1837 og død 12.6.1914 i Klitmøller.","2788"],
+[39,"Ane Marie Pedersdatter","1835–1897","Født 9.4.1835 i Vangså, Vang sogn. Død i Klitmøller.","2786"],
+[76,"Peder Christensen Hausgaard","1792–1872","Skipper og handelsmand i Klitmøller.","1054"],
+[77,"Mette Christensdatter Draxbech","1796–1874","Født og død i Klitmøller.","1059"],
+[78,"Peder Christian Andersen Møller","1799–1847","Skipper. Druknede på Limfjorden ved Vangså.","2773"],
+[79,"Bierte Erichsdatter Odde","1798–1879","Født og død i Klitmøller.","2581"],
+[152,"Christen Pedersen Møller","1768–1840","Skipper.","981"],
+[153,"Anne Marie Christensdatter Brandi","1765–1850","","973"],
+[154,"Christen Pedersen Drasbech","1745–1812","Skipper.","1158"],
+[155,"Inger Marie Larsdatter","1760–1812","","2062"],
+[156,"Anders Nielsen Møller","1776–1819","Skipper.","40"],
+[157,"Inger Christensdatter Odde","1774–1805","","1181"],
+[158,"Erich Christensen Odde","1770–1844","Matros, husmand og fisker.","2580"],
+[159,"Anne Marie Christensdatter Møll","1762–1841",""],
+[304,"Peder Andersen Møller","1736–1800","Skipper og skudeejer i Klitmøller.","982"],
+[305,"Dorethe Christensdatter Bach","1736–1800","","850"],
+[306,"Christen Christensen Brandi","1722–1803","Skipper og skudeejer.","75"],
+[307,"Karen Christensdatter Krog","1727–1784","","76"],
+[308,"Peder Christensen Drasbech","1695–1774","Husmand, skipper og skudeparthaver i Klitmøller.","883"],
+[309,"Mette Christensdatter Blach","1716–1802","","884"],
+[310,"Laurits Knudsen","1729–1769","","2058"],
+[311,"Gertrud Christensdatter Blach","1722–1781","","888"],
+[312,"Niels Andersen Møller","1743–1807","Skibstømrer.","37"],
+[313,"Johanne Poulsdatter Brandi","1751–1805","","38"],
+[314,"Christen Nielsen Odde","1735–1797","Sømand.","4511"],
+[315,"Christenze Pedersdatter Broe","1731–1804","","4465"],
+[318,"Christen Andersen Møll","1720–1793","Skipper.","26"],
+[319,"Birgitte Christensdatter Krog","1723–1763","","27"],
+[10, "Jens Sloth Nielsen", "1911–", "Født 14.10.1911. Tekstilarbejder i Tingstrup (1934) og Thisted (1957). Gift med Helga 2.1.1934 i Thisted Kirke (Grethes dåb og vielse, brindt.dk)."],
+[11, "Helga Nielsen, f. Poulsen", "1909–", "Født 6.12.1909."],
+[24, "Niels Christian Poulsen", "1860–", "Gårdejer i Søndre Skjoldborg (folketælling 1901)."],
+[25, "Karen Marie Poulsen, f. Christensen", "1864–", "Husmor i Søndre Skjoldborg (1901). Børn: Maren, Christen Henning, Poul Kanstrup, Peder Edvardsen og Marius Christian."],
+[32, "Peder Christian Nielsen", "1830–1913", "Gårdmand. Født 20.5.1830 i Østerild Sønderby, død 22.11.1913 i Østerild. Gift 1) 1851 med Inger Kirstine Larsdatter Badstue, 2) 1861 med Maren Cathrine Pedersdatter (badstue.me)."],
+[33, "Inger Kirstine Larsdatter Badstue", "1827–1861", "Født 29.10.1827 i Hovsør, Østerild. Død af tæring 26.3.1861, to uger efter sønnen Niels Christians fødsel. Det er gennem hende, at navnet Badstue kom ind i slægten (badstue.me)."],
+[34, "Johannes Petterson", "1831–1900", "Husmand og gartner, født 7.1.1831 i Sct. Olofs sogn i Sverige. Død 24.5.1900 i Tingstrup. Boede i 1890 hos datteren og svigersønnen i Østerild (badstue.me, folketælling 1890)."],
+[35, "Karen Marie Nielsdatter", "1831–1866", "Født 24.2.1831 på Hunstrup Hospital, tvilling. Død 25.1.1866 i Østerild (badstue.me)."],
+[36, "Hans Andersen", "", "Husmand i Hjardal, Øster Vandet sogn (Christians dåb 1861 og konfirmation 1876, brindt.dk)."],
+[37, "Ane Andersdatter", "ca. 1822–", "Hjardal, Øster Vandet sogn."],
+[64, "Niels Madsen", "1784–1867", "Gårdmand i Østerild (badstue.me)."],
+[65, "Kirsten Michelsdatter", "1791–1849", "Født i Kløv, Hunstrup sogn (badstue.me)."],
+[66, "Lars Christian Nielsen Badstue", "1797–1851", "Skipper, senere kroejer. Født 7.6.1797 i Øsløs. Ejede gården Aldershvile 1835–43 og var kromand på Østerild Kro fra 1842, hvor han døde 23.4.1851 (badstue.me)."],
+[67, "Kirsten Maria Marcusdatter", "1803–1853", "Døbt 6.11.1803 i Vesløs. Død 14.2.1853 i Østerild (badstue.me)."],
+[68, "Petter Jønsson", "1790–", "Kurvemager i Sverige (badstue.me)."],
+[69, "Anne Andersdotter", "1788–1835", "Sverige (badstue.me)."],
+[70, "Niels Christian Christensen Vestergaard", "1787–1865", "(badstue.me)"],
+[71, "Karen Marie Nielsdatter", "1795–1865", "(badstue.me)"],
+[128, "Mads Christensen", "", "(badstue.me)"],
+[129, "Maren Nielsdatter", "", "(badstue.me)"],
+[130, "Michel Nielsen", "", "(badstue.me)"],
+[131, "Anne Margrethe Nielsdatter", "", "(badstue.me)"],
+[132, "Niels Christensen Badstue", "1766–1815", "Krejlerskipper og husmand. Født 11.5.1766 på Øsløs Badstue på Hannæs, død 24.5.1815 i Øsløs. Fik som 18-årig i 1784 skøde på fødehjemmet, som han i 1789 solgte til sin lillebror Peder; samme år giftede han sig med Inger Kirstine Jensdatter og købte hendes fødehjem (badstue.me; bogen Slægten Badstue, 2002)."],
+[133, "Inger Kirstine Jensdatter", "1768–1834", "Født og død i Øsløs (badstue.me)."],
+[134, "Marcus Nielsen", "1777–1866", "Gårdmand (badstue.me)."],
+[135, "Kirsten Nielsdatter", "1776–1856", "(badstue.me)"],
+[136, "Jon Svensson", "", "Møller i Sverige (badstue.me)."],
+[137, "Kiersti Espensdotter", "", "Sverige (badstue.me)."],
+[138, "Anders Svensson", "", "Bonde i Sverige (badstue.me)."],
+[139, "Bolla Klemedsdotter", "", "Sverige (badstue.me)."],
+[264, "Christen Pedersen Badstue", "ca. 1702/04–1793", "Velhavende kåg- eller krejlerskipper, der sejlede rundt på Limfjorden og solgte sild, potter, træsko og halmreb. Kom til Øsløs Badstue ved Skårup senest 1733 og blev selvejer af stedet. Død 9.12.1793, 89 år. Han fik ni børn i to ægteskaber; den ældste søn Peder rejste via Amsterdam til Ostindien. badstue.me angiver fødsel 4.12.1702 i Øsløs, mens bogen Slægten Badstue (2002) kalder ham »af ukendt herkomst«. Stednavnet Badstue (»Badstuffuenn«) kendes fra 1610."],
+[265, "Maren Nielsdatter", "ca. 1735–1817", "Christens anden hustru, gift 1763/64. Død 4.5.1817 i Øsløs, 82 år (Slægten Badstue, 2002)."],
+[266, "Jens Jacobsen Dybdahl", "1715–1784", "(badstue.me)"],
+[267, "Marie Pedersdatter Dybdahl Haugaard", "1733–1818", "(badstue.me)"],
+[268, "Niels Marcussen", "", "(badstue.me)"],
+[269, "Kirsten Christensdatter", "", "(badstue.me)"],
+[270, "Niels Christensen", "", "Smed (badstue.me)."],
+[271, "Kirsten Thomasdatter", "", "(badstue.me)"],
+[528, "Peder Jensen i Rolighed", "", "Usikker: badstue.me nævner ham som Christens far (kirkebogen 1702), men bogen Slægten Badstue har forgæves søgt Christens dåb i Øsløs."],
+[529, "Johanne Christensdatter", "ca. 1665–1704", "Født i Tømmerby, død 3.3.1704 i Øsløs (badstue.me)."],
+[1058, "Christen Christensen", "", "(badstue.me)"],
+[1059, "Maren Christensdatter", "", "(badstue.me)"],
+[20, "Niels Christian Madsen Nielsen", "", "Farver på Morup Mølle, Ørum sogn (Jens’ dåb 1911, Ørum kirkebog)."],
+[21, "Mette Kirstine Nielsen, f. Christensen", "ca. 1889–", "22 år ved sønnen Jens’ fødsel 14.10.1911 på Morup Mølle."],
+[22, "Poul Christian Poulsen", "", "Håndværker i Thisted, Vestergade 51 (erhvervet er svært at tyde i kirkebogen). Gift 1.2.1902 i Aarhus Domkirke (Helgas dåb 1910)."],
+[23, "Mariane Petrea Dagmar Poulsen, f. Hansen", "ca. 1879–", "30 år ved datteren Helgas fødsel 6.12.1909 i Thisted."],
+[28, "Jens Iversen Mikkelsen Hummelshøj", "1850–1936", "Født 14.3.1850 i Villerslev. Gårdejer i Elsted, Snedsted sogn (folketællinger 1890–1930), senere rentier. Død 1936. Gift 1880. Sønnen Johannes Mikkelsen Hummelshøj (22.1.1892–19.1.1953) og hans kone Anna (1895–1978) har en gravsten, som familien har fotograferet."],
+[29, "Gjertrud Kirstine Hummelshøj, f. Kristensen Gundgaard", "1859–", "Født 23.1.1859 i Hassing. Mor til bl.a. Abelone, Kristen Gundgaard, Johanne, Marie Magdalene, Johannes, Frederik Severin og Emil (folketælling 1901)."],
+[30, "Hans Christian Frederiksen", "1881–", "Født 31.7.1881 i Ravnstrup. Træhandler, senere landmand i Hørdum. Gift 5.4.1908 i Hørdum Kirke (Jennys dåb 1911, folketælling 1916)."],
+[31, "Helvine Marie Frederiksen, f. Olesen", "1886–", "Født 27.3.1886 i Hørdum."],
+[56, "Michel Jensen Hummelshøj", "1816–", "Født i Stagstrup sogn. Levede af sin jordlod i Villerslev by (folketælling 1860)."],
+[57, "Maren Pedersdatter", "1820–", "Født i Villerslev. Børn bl.a. Magdalene, Thomas, Jens, Maren, Maren Kirstine og Ane (folketælling 1860)."],
+[115, "Kirsten Andersdatter", "1781–", "Født i Skyum sogn. Enke, boede i 1860 hos svigersønnen Michel i Villerslev."]
+];
+const P={
+CCD:["Christen Christensen Drasbech","ca. 1661–1745","Skudeejer i Klitmøller.","56"],
+BAB:["Birgitte Andersdatter Broe","ca. 1661–1701","","57"],
+COD:["Christen Olufsen Dragsbech","ca. 1634–1715","Skipper.","58"],
+EP:["Else Pedersdatter","1634–1714","","59"],
+ANB:["Anders Nielsen Broe","ca. 1630–ca. 1690","Skipper.","60"],
+GMK:["Gertrud Mortensdatter Kløvborg","ca. 1631–1717","","61"],
+CMB:["Christen Michelsen Blach","1677–1755","Skipper.","47"],
+MCD:["Maren Christensdatter Dragsbech","1689–1762","","48"],
+MCB:["Michel Christensen Blach","ca. 1648–1727","Skipper.","50"],
+ICK:["Inger Christensdatter Krog","ca. 1651–1729","","51"],
+CKB:["Christen Christensen Kløvborg Bach","1703–1752","Fisker.","840"],
+BCB:["Bodil Christensdatter Blach","1711–1785","","841"],
+CCB:["Christen Christensen Bach","1654–1736","Skipper.","842"],
+DCK:["Dorethe Christensdatter Kløvborg","1664–1734","","843"],
+ANP:["Anders Nielsen Poulsen","1697–1775","Skudeejer.","84"],
+MPM:["Maren Pedersdatter Møller","ca. 1703–1780","","85"],
+NPS:["Niels Pedersen Skræder","ca. 1630–1712","Skrædder.","86"],
+KA:["Kirsten Andersdatter","ca. 1650–1733","","87"],
+CCBr:["Christen Christensen Brandi","1692–1772","Skipper.","77"],
+MMP:["Mette Marie Pedersdatter","1686–1756","","80"],
+CMBr:["Christen Michelsen Brandi","1658–1706","","78"],
+KAB:["Karen Andersdatter Broe","1659–1741","","79"],
+CMK:["Christen Michelsen Krogh","ca. 1690–1742","Skipper.","71"],
+AMD:["Ane Marie Christensdatter Dragsbech","1693–1761","","72"],
+PCB:["Poul Christensen Brandi","1721–1791","Skipper.","92"],
+KPS:["Karen Pedersdatter Schinderup","ca. 1717–1794","","93"],
+PNS:["Peder Nielsen Schinderup","ca. 1669–1747","","94"],
+JJ:["Johanna Jensdatter","ca. 1679–1757","","95"],
+NCO:["Niels Christensen Odde","1691–1773","","7685"],
+ECK:["Else Christensdatter Krog","1695–1746","","7678"],
+CCK:["Christen Christensen Krog","1655–ca. 1712","Skipper.","1205"],
+BMB:["Bodil Michelsdatter Blach","1664–1705","","7672"],
+PPB:["Peder Pedersen Olesen Broe","1692–1738","","4456"],
+AB:["Anne Bollesdatter","ca. 1693–1762","","4461"],
+PAB:["Peder Andersen Broe","1660–1711","Skipper.","814"],
+MNS:["Maren Nielsdatter Schinderup","1661–1748","","1221"],
+AMB:["Anders Matzen Bagge","ca. 1666–1744","Skipper.","66"],
+DCD:["Dorethe Christensdatter Drasbech","ca. 1673–1743","","67"]
+};
+const M="608ANP 609MPM 1216NPS 1217KA 610CKB 611BCB 1220CCB 1221DCK 612CCBr 613MMP 1224CMBr 1225KAB 614CMK 615AMD 1228MCB 1229ICK 1230CCD 1231BAB 616CCD 617BAB 1232COD 1233EP 1234ANB 1235GMK 618CMB 619MCD 1236MCB 1237ICK 1238CCD 1239BAB 622CMB 623MCD 1244MCB 1245ICK 1246CCD 1247BAB 624ANP 625MPM 1248NPS 1249KA 626PCB 627KPS 1252CCBr 1253MMP 1254PNS 1255JJ 628NCO 629ECK 1258CCK 1259BMB 630PPB 631AB 1260PAB 1261MNS 636AMB 637DCD 1274COD 1275EP 638CMK 639AMD 1276MCB 1277ICK 1278CCD 1279BAB".split(' ').map(t=>{const m=t.match(/^(\d+)(.+)$/);return[+m[1],...P[m[2]]]});
+const gen=n=>Math.floor(Math.log2(n));
+// Jeppe = 2 in the children's numbering
+const K=n=>(1<<(gen(n)+1))|(n-(1<<gen(n)));
+const D=[[1,"Karla og Bjørn","","Karla Vestbo Badstue og Bjørn Vestbo Badstue."],[2,"Jeppe Badstue","","Far."],[3,"Frederikke Vestbo Gregersen","","Mor."],
+...DJ.concat(M).map(d=>[K(d[0]),...d.slice(1)]),
+[6,"Bjarne Gregersen","","Frederikkes far."],
+[7,"Agnes Vestbo","","Frederikkes mor."],
+[12,"Jørgen Gregersen","1938–2010","Født 16.9.1938, død 4.3.2010 (gravsten på Kristrup Kirkegård). Født og opvokset i Romalt ved Randers som den mellemste af tre brødre. Gik i skole i Kristrup. Gift med Else 1958. Død i marts 2010, 71 år, i Randers (mindeord i Randers Amtsavis 10.3.2010)."],
+[24,"Anders Magnus Gregersen","1902–1986","Født 18.3.1902 på Aarslev Præstegaard, Årslev sogn ved Randers, hvor faren var forpagter (dåb læst i kirkebogen), død 16.9.1986, begravet på Kristrup Kirkegård (dk-gravsten). Drev et mindre landbrug i Romalt ved Randers og var i en årrække sognefoged, kendt som \"Sheriffen fra Romalt\" (Jørgens mindeord 2010, familien)."],
+[25,"Petrea Gregersen","1902–1974","Jørgens mor, født 5.9.1902, død 5.11.1974. Ligger i samme grav som Magnus på Kristrup Kirkegård. Muligvis Petrea Jensine (familien). Pigenavn ukendt."],[48,"Jens Gregersen","1865–1929","Magnus' far, bekræftet i dåben 1902. Født 13.11.1865 i Mariager landsogn (Alstrup ifølge gravstenen). Forpagter af Aarslev Præstegaard (folketællinger 1901 og 1906), senere i Romalt, hvor han døde 10.11.1929. Begravet på Kristrup Kirkegård."],[49,"Kirstine Gregersen, f. Petersen","1872–1940","Magnus' mor. Født 28.2.1872 i Kristrup sogn, død 10.3.1940. Begravet sammen med Jens på Kristrup Kirkegård. Ældste søn: Peter Gerhart (f. 1897)."],
+[13,"Else Gregersen, f. Poulsen","1936–2020","Født 1.6.1936 på Hobro Amtssygehus som Else Paulsen/Poulsen (Hobro kirkebog). Voksede op i Mariager, hvor forældrene havde et mælkeudsalg; familien flyttede efter krigen til en gård i Gjern, siden Dronningborg og Tjærby Nordgård. Randers Realskole og handelsskole, bogholder på Vorup Tømmerhandel i 14 år og senere ansat på Askeladen i Århus. Gift med Jørgen 1958; de byggede hus på Vorup Kirkevej i 1963. Død i oktober 2020, 84 år, bisat fra Kristrup Kapel. Hun nåede at møde oldebarnet Karla (mindeord af sønnen Bjarne, Randers Amtsavis 8.10.2020)."],
+[26,"Oscar Ejnar Poulsen","1908–","Født 9.12.1908 på Højris Mark i Ikast sogn, døbt 3.1.1909 i Ikast Kirke (kirkebogen; folketællingen 1930 har samme dato). Familien flyttede til Mariager, og i 1930 var han karl på Mariagergaarden, mens forældrene havde gården Louiselund på Mariager Mark. Mælkehandler i Mariager (Elses dåb 1936), senere landmand i Gjern og på Tjærby Nordgård. Præsten stavede navnet »Oskar Ejnar Paulsen«."],
+[27,"Marie Poulsen, f. Hansen","1909–","Født 18.1.1909. Gift med Oscar 10.9.1933. Kirkebogen ser ud til at skrive »Viede i Rarup« (måske Karup eller Rårup). Det var ikke i Mariager. Hendes forældre er endnu ukendte."],[52,"Anders Peter Poulsen","1872–","Født 27.12.1872 i Funder ved Silkeborg. Daglejer, husmand, siden landmand på Højris Mark i Ikast og fra senest 1930 på Louiselund, Mariager Mark. Gift 11.3.1904 i Funder Kirke. Fire børn, blandt dem Oscar og barbermester Carl Stein Poulsen."],[53,"Marie Christine Poulsen, f. Nielsen","1885–","Født 3.5.1885 på Grødde Mark i Ikast sogn (dåb læst i kirkebogen)."],[104,"Poul Rasmussen","ca. 1823–før 1901","Hjulmand og husmand i Funder (folketælling 1880). Død før 1901."],[105,"Marie Magdalene Kirstine Rasmussen, f. Mikkelsen","ca. 1835–","Født i Kragelund sogn. Enke i Funder i 1901. Mindst fem børn."],[106,"Carl Nielsen","","Inderste på Grødde Mark i Ikast (1885), siden husmand i Kølkær (1904)."],[107,"Marie Christine Nielsen, f. Jørgensen","ca. 1864–",""],
+[14,"Verner Østergaard","1932–","Født 2.6.1932 og døbt 10.7.1932 i Bandholm på Lolland (samme navn og fødselsdato i Bandholm kirkebog; at det er ham, er meget sandsynligt, men ikke bekræftet af familien). Frederikkes morfar. Boede senere i Sinding ved Silkeborg, begravet i Sinding."],
+[28,"Niels Christian Østergaard","1895–","Født 13.3.1895 i Ørum sogn ved Skive (Fjends herred) og voksede op på Hørup i Vester Bjerregrav. Flyttede i 1917 til Sydsjælland som karl og siden til Falster, hvor han var fodermester. Gift 26.5.1925 i Stadager Kirke. Statshusmand ved Bandholm på Lolland (1930), med børnene Anna Marie, Niels Knud, Inge Margrethe og Kjeld, før Verner kom til i 1932."],
+[29,"Ingeborg Nielsine Østergaard, f. Mortensen","1900–","Født 26.12.1900 i Sundby, Stadager sogn på Falster, datter af tømrermester Laurits Frederik Mortensen (dåb læst i kirkebogen)."],[56,"Christian Østergaard","1866–","Født 20.6.1866 i Ørum sogn, Fjends herred. Landmand på Hørup i Vester Bjerregrav (1911). Mindst ni børn. Hans forældre er endnu ukendte; et muligt bud er Niels Nielsen og Kjersten Pedersen i Sønder Ørum."],[57,"Maren Østergaard","1872–","Født 6.1.1872 i Rødding, Viborg amt. Pigenavn ukendt."],[58,"Laurits Frederik Mortensen","1864–","Født 13.7.1864 i Stadager sogn. Tømrermester i Sundby på Falster, gift 15.12.1893 i Stadager. Enkemand i 1925."],[59,"Anna Rasmine Mortensen, f. Pedersen","1870–ca. 1920","Født 6.4.1870 i Nørre Kirkeby sogn, Falster. Seks børn. Død mellem 1911 og 1925."],[116,"Niels Mortensen","ca. 1839–","Tømmermand i Sundby, Stadager sogn (folketællinger 1870 og 1890)."],[117,"Ane Kirstine Mortensen, f. Nielsen","ca. 1836–",""],[119,"Maren Kirstine Pedersen","1838–","Født 29.9.1838 i Stadager sogn. Boede hos datteren i Sundby og blev over 87 år gammel."],
+[30,"Julius Emanuel Johannes Lund Vestbo","1896–","Født 17.8.1896 i Frederikshavn, død 10.5.1966 i Tarm, begravet ved Egvad Kirke. Familien hed oprindelig Jensen. Voksede op i København og forlod sin læreplads som 16-årig for at blive landarbejder i Jylland. Husmand i Foersum, Egvad sogn ved Tarm (folketælling 1940), senere Brosbøl pr. Tarm. Sognerådsmedlem, amtsrådsmedlem og fra 1954 formand for De samvirkende jydske Husmandsforeninger og medlem af hovedbestyrelsen for De samvirkende danske Husmandsforeninger. Har en artikel i Dansk Biografisk Leksikon. En mindesten står ved Brosbølgård."],
+[31,"Agnes Johanne Vestbo, f. Jensen","1909–1981","Født 17.9.1909 i Bording, død 11.9.1981 i Lyne. Gift med Emanuel 5.5.1927. Mor til Gerda, Verner, Grete, Johannes, Helga og Else (folketælling 1940)."],
+[60,"Jens Johan Julius (Jensen) Vestbo","1853–1908","Født 6.10.1853 i Løkken, Furreby sogn. Sømand i Løkken, i 1890 styrmand på fyrskibet »Skagens Rev« ved Frederikshavn, siden fyrskibsfører. Død 19.11.1908 på Københavns Amts Sygehus, Frederiksberg, boede på Dronning Olgasvej 53, begravet på Fasan Kirkegård. Familien var metodister (Herrens Kirke – Golgatha). Navnet Vestbo blev taget efter 1890."],
+[61,"Jensine Severine Petrea Vestbo, f. Lund","1854–1928","Født 23.10.1854 i Sæby, datter af fisker Thomas Christian Lund, og derfor skiftevis kaldt Lund og Thomsen (»Thomas' datter«). Både Kraks Blå Bog og Dansk Biografisk Leksikon har altså ret. Mindst syv børn, blandt dem Julius. Død 12.1.1928 som enke, bosat i Brosbøl i Egvad. Hun døde formentlig i Tarm (dødsattest)."],
+[62,"Anton Jensen","1879–1922","Født 18.2.1879 i Bording, søn af husmand og smed Søren Jensen og Johanne Kathrine Kristensen (dåb læst i kirkebogen). Karetmager og landbruger, i 1901 husejer på Skygge i Engesvang, senere på Bodholt i Bording. Død 25.7.1922 af tuberkulose på Hestlund i Bording, 43 år."],
+[63,"Antoinette Klaudiane Jensen, f. Lauritsen","1889–1943","Født 19.5.1889 i Bording og voksede op på Ravnholdtlund og Ravnholdt. Gift med Anton som 20-årig. Blev gift igen efter hans død og hed siden Larsen. Død 29.3.1943 i Bording Kirkeby."],[120,"Jens Severin Jensen","1830–","Født 23.2.1830 i Løkken. Matros, i 1870 skipper i Løkken."],[121,"Mette Marie Jensen, f. Johansen","ca. 1820–","Født i Frederikshavn. Kaldes »Hansen« i sønnens dødsregister 1908."],[122,"Thomas Christian Lund","ca. 1833–1897","Fisker i Sæby, ifølge folketællingerne 1834–1880. Død 1897 i Hørby, 64 år."],[123,"Jacobine Amalie Lund, f. Christensdatter","ca. 1832–","Tjenestepige i Aalborg i 1850, siden fiskerkone i Sæby."],[124,"Søren Jensen","1852–","Født 24.1.1852 i Fajstrup, Lading sogn. Smedelærling i 1870, siden husmand og smed i Bording."],[125,"Johanne Kathrine Jensen, f. Kristensen","ca. 1845–","Født i Fajstrup, Lading sogn."],[126,"Martinus Lauritsen","1859–1928","Født 11.10.1859 i Serup sogn, Viborg amt. Landbruger på Ravnholdtlund og Ravnholdt i Bording, senere rentier. Død 30.3.1928 på Herning Amtssygehus."],[127,"Ane Lauritsen, f. Kristensen","1864–","Født 18.8.1864 i Ikast. Mindst otte børn. Opført som barnebarn på Ravnholdtlund i 1870, så hun kan være datter af Inger Hansen og barnebarn af Hans Peder Pedersen (ikke bekræftet)."],[240,"Jens Svendsen","ca. 1798–","Sandsynlig far: matros og fisker i Løkken, med Jens Severin som søn i folketællingerne 1834–50."],[241,"Kirsten Sørensdatter","ca. 1797–","Sandsynlig mor (folketællinger i Løkken)."],[244,"Peter Jensen Lund","ca. 1787–","Sandsynlig far: fisker i Sæby (folketællinger 1834 og 1850)."],[245,"Maren Kirstine Christensdatter","ca. 1806–","Sandsynlig mor. Boede i 1860 som enke hos Thomas."],[250,"Christen Sørensen","ca. 1808–","Sandsynlig far: inderste og daglejer i Fajstrup, Lading sogn (1845, 1850)."],[251,"Ane Cathrine Nielsdatter","ca. 1812–","Sandsynlig mor."],[252,"Lauritz Andersen","ca. 1822–","Husmand på Tandskov i Serup sogn, født i Hinge- eller Vinderslev-egnen. Nævnt som far i Martinus' dødsregister 1928."],[253,"Mette Claudine Pedersdatter","ca. 1823–","Født i Snejbjerg, Ringkøbing amt."],
+[15,"Grete Vestbo Østergaard","1932–2013","Født 10.8.1932 i Egvad sogn ved Tarm. Død 2013, 80 år. Frederikkes mormor. Fra Sinding ved Silkeborg, begravet i Sinding. Døbt Grete Lund Vestbo, men brugte ikke navnet Lund, og det står heller ikke på gravstenen. Geni bekræfter, at hun er mor til Agnes Vestbo Gregersen, og at hun havde mindst otte søskende, bl.a. Gerda Lund Vestbo (1928–2007)."]];
+const PD=new Map(D.map(d=>[d[0],d]));
+const key=d=>d[1]+'|'+d[2];
+const side=n=>n<2?0:((n>>(gen(n)-1))&1)?2:1;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+const $=id=>document.getElementById(id);
+function rel(n){
+ if(n===1)return"Karla og Bjørn";
+ const b=n.toString(2).slice(1).split('').map(x=>x==='0'?'far':'mor');
+ const g=[];for(let i=0;i<b.length;i+=2)g.push(b.slice(i,i+2).join(''));
+ const s=g.join('s ');return s[0].toUpperCase()+s.slice(1);
+}
+const GN=["Børnene","Forældre","Bedsteforældre","Oldeforældre","Tipoldeforældre","Tiptipoldeforældre","3× tipoldeforældre","4× tipoldeforældre","5× tipoldeforældre","6× tipoldeforældre","7× tipoldeforældre","8× tipoldeforældre","9× tipoldeforældre","10× tipoldeforældre"];
+const maxG=Math.max(...D.map(d=>gen(d[0])));
+const years=D.map(d=>(String(d[2]).match(/\d{4}/)||[])[0]).filter(Boolean).map(Number);
+$('sN').textContent=new Set(D.filter(d=>d[0]>1).map(key)).size+2;
+$('sG').textContent=maxG+1;
+$('sY').textContent='ca. '+Math.min(...years);
+const link=d=>d[4]?`<a href="https://brindt.dk/erik_brindt/${d[4]}.htm" target="_blank" rel="noopener">Kilde: brindt.dk</a>`:'';
+
+/* snow */
+(()=>{const s=$('snow');if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;let h='';
+ for(let i=0;i<34;i++){const z=2+Math.random()*4;h+=`<i style="left:${Math.random()*100}%;width:${z}px;height:${z}px;opacity:${.25+Math.random()*.5};animation-duration:${9+Math.random()*12}s;animation-delay:-${Math.random()*20}s;--dx:${(Math.random()*60-30).toFixed(0)}px"></i>`}
+ s.innerHTML=h})();
+
+/* fan geometry */
+const fir='#2a7a5f',berry='#b8324a';
+function shade(c,g){const t=Math.min(.42,g*.04),n=parseInt(c.slice(1),16),r=n>>16,gg=n>>8&255,b=n&255,m=v=>Math.round(v+(255-v)*t);return`rgb(${m(r)},${m(gg)},${m(b)})`}
+function fanSVG(W,G,labels){
+ const R=W/2,r0=R*(labels?.2:.15),rings=[r0];
+ for(let g=1;g<=G;g++)rings.push(r0+(R-r0-3)*(1-Math.pow(.83,g))/(1-Math.pow(.83,G)));
+ const cx=R,cy=R,pt=(r,a)=>[(cx+r*Math.cos(a)).toFixed(1),(cy+r*Math.sin(a)).toFixed(1)];
+ let out=`<path tabindex="0" data-n="1" d="M${cx-r0},${cy} A${r0},${r0} 0 0 1 ${cx+r0},${cy} Z" fill="#d9a441"/>`,txt='';
+ for(let g=1;g<=G;g++){
+  const c=2**g,ri=rings[g-1],ro=rings[g];
+  for(let k=0;k<c;k++){
+   const n=c+k,a0=Math.PI+Math.PI*k/c,a1=Math.PI+Math.PI*(k+1)/c,has=PD.has(n);
+   const p1=pt(ri,a0),p2=pt(ro,a0),p3=pt(ro,a1),p4=pt(ri,a1);
+   out+=`<path ${labels?`tabindex="${has?0:-1}" `:''}data-n="${n}" d="M${p1} L${p2} A${ro},${ro} 0 0 1 ${p3} L${p4} A${ri},${ri} 0 0 0 ${p1}Z" fill="${has?shade(side(n)===2?berry:fir,g):'#ffffff1c'}"/>`;
+   if(labels&&has){
+    const nm=PD.get(n)[1].split(' ')[0],am=(a0+a1)/2,[tx,ty]=pt((ri+ro)/2,am),arc=(ri+ro)/2*Math.PI/c,th=ro-ri,len=nm.length*6.3;
+    if(g<=2&&arc>len+6)txt+=`<text x="${tx}" y="${ty}" text-anchor="middle" dominant-baseline="middle" transform="rotate(${(am*180/Math.PI+90).toFixed(1)} ${tx} ${ty})">${esc(nm)}</text>`;
+    else if(g>2&&arc>12&&th>len+6){const dg=am*180/Math.PI;txt+=`<text x="${tx}" y="${ty}" text-anchor="middle" dominant-baseline="middle" transform="rotate(${(dg>270?dg:dg-180).toFixed(1)} ${tx} ${ty})">${esc(nm)}</text>`}
+   }
+  }
+ }
+ if(labels){const fs=Math.max(10,Math.min(17,r0*.27));txt+=`<text class="c" style="font-size:${fs}px" x="${cx}" y="${cy-r0*.52}" text-anchor="middle">Karla &amp;</text><text class="c" style="font-size:${fs}px" x="${cx}" y="${cy-r0*.52+fs*1.05}" text-anchor="middle">Bjørn</text>`}
+ return{vb:`0 0 ${W} ${(R+4).toFixed(0)}`,h:R+4,html:out+txt};
+}
+/* mini fan on cover */
+{const f=fanSVG(330,maxG,false);const m=$('mini');m.setAttribute('viewBox',f.vb);m.innerHTML=f.html}
+
+/* main fan with zoom */
+const svg=$('fan'),sc=$('scroller');let Z=1,sel=0;
+function draw(){
+ const base=sc.clientWidth||600,W=Math.round(base*Z);
+ const f=fanSVG(W,maxG,true);
+ svg.style.width=W+'px';svg.style.height=f.h+'px';svg.setAttribute('viewBox',f.vb);svg.innerHTML=f.html;
+ if(sel){const p=svg.querySelector(`path[data-n="${sel}"]`);p&&p.classList.add('sel')}
+}
+new ResizeObserver(()=>draw()).observe(sc);
+document.querySelectorAll('.tools button').forEach(b=>b.addEventListener('click',()=>{
+ const old=Z,cx=(sc.scrollLeft+sc.clientWidth/2)/(sc.clientWidth*old);
+ Z=+b.dataset.z;document.querySelectorAll('.tools button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw();
+ sc.scrollLeft=Math.max(0,cx*sc.clientWidth*Z-sc.clientWidth/2);
+}));
+function show(n,scroll){
+ const d=PD.get(n),el=$('pick');sel=n;
+ svg.querySelectorAll('path.sel').forEach(p=>p.classList.remove('sel'));
+ const p=svg.querySelector(`path[data-n="${n}"]`);p&&p.classList.add('sel');
+ if(!d){el.innerHTML=`<span class="rel">${esc(rel(n))}</span><h3>Ikke fundet endnu</h3><p>Denne plads venter stadig på et navn.</p>`}
+ else el.innerHTML=`<span class="rel">${esc(rel(n))} · ${esc(GN[gen(n)]||'')}</span><h3>${esc(d[1])}</h3>${d[2]?`<div class="y">${esc(d[2])}</div>`:''}${d[3]?`<p>${esc(d[3])}</p>`:''}${link(d)}`;
+ if(scroll&&matchMedia('(max-width:820px)').matches){const r=el.getBoundingClientRect();if(r.top>innerHeight-120||r.bottom<0)el.scrollIntoView({behavior:'smooth',block:'nearest'})}
+}
+svg.addEventListener('click',e=>{const n=e.target.dataset?.n;if(n)show(+n,true)});
+svg.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.dataset?.n){e.preventDefault();show(+e.target.dataset.n)}});
+
+/* story tabs */
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
+ $('side-f').classList.toggle('on',b.dataset.t==='f');$('side-b').classList.toggle('on',b.dataset.t==='b');
+}));
+
+/* generations list */
+let S=0,Q='';
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function renderGens(){
+ const q=norm(Q.trim());let total=0;
+ const html=GN.slice(1,maxG+1).map((t,i)=>{
+  const g=i+1,all=D.filter(d=>gen(d[0])===g),seen=new Map();
+  all.forEach(d=>{const k=key(d);if(seen.has(k))seen.get(k).r.push(d[0]);else seen.set(k,{d,r:[d[0]]})});
+  let list=[...seen.values()].filter(({d})=>(!S||side(d[0])===S)&&(!q||norm(d.slice(1,4).join(' ')).includes(q)));
+  if(!list.length)return'';total+=list.length;
+  const open=q||g<=2?' open':'';
+  return `<details class="gen"${open}><summary><h3>${t}</h3><span>${q||S?list.length+' vist':`${all.length} af ${2**g} fundet`}</span></summary><div class="cards">${list.map(({d,r})=>`<div class="c ${side(d[0])===2?'m':''}"><span class="r">${r.map(n=>esc(rel(n))).join(' · ')}${r.length>1?' (samme person ad flere linjer)':''}</span><b>${esc(d[1])}</b>${d[2]?`<span class="y">${esc(d[2])}</span>`:''}${d[3]?`<p>${esc(d[3])}</p>`:''}${link(d)}</div>`).join('')}</div></details>`
+ }).join('');
+ $('gens').innerHTML=html||`<p class="empty">Ingen aner matcher søgningen.</p>`;
+}
+renderGens();
+$('q').addEventListener('input',e=>{Q=e.target.value;renderGens()});
+document.querySelectorAll('.filter button').forEach(b=>b.addEventListener('click',()=>{
+ S=+b.dataset.s;document.querySelectorAll('.filter button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderGens();
+}));
+
+}
+</script>
+</body>
+</html>
